@@ -48,27 +48,42 @@ def cover(d, p):
 
 
 def place(d, p):
-    total = sum(1 for s in p["slides"] if s["kind"] == "place")
-    tags = "".join(f'<span style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:6px 16px;margin-right:8px">{t}</span>' for t in d["tags"])
-    info = "".join(
-        f'<div style="display:grid;grid-template-columns:88px 1fr;align-items:baseline;margin-bottom:10px">'
-        f'<span style="font-size:18px;font-weight:600;letter-spacing:.1em;opacity:.6">{k}</span>'
-        f'<span style="font-size:23px;font-weight:400;letter-spacing:-.015em;line-height:1.5">{v}</span></div>'
-        for k, v in d["info"])
+    """배경 = 상호명이 보이는 외관, 위쪽에 음식 사진을 오려 붙인 느낌으로 작게 배치"""
+    pics = d.get("pics", [])
+    n = len(pics)
+    size = d.get("pics_size") or {1: 340, 2: 330, 3: 280}.get(n, 300)
+    top0 = d.get("pics_top", 150)
+    gap = 36 if n == 3 else 0
+    if n == 2:  # 좌우로 벌려서 배치
+        xs = [96, 1080 - 96 - size]
+    else:
+        total = n * size + (n - 1) * gap
+        start = (1080 - total) // 2
+        xs = [start + i * (size + gap) for i in range(n)]
+    tops = [top0 + (i % 2) * 40 if n == 2 else top0 for i in range(n)]
+    cards = "".join(
+        f'<div style="position:absolute;left:{x}px;top:{t}px;width:{size}px">'
+        f'<div style="width:{size}px;height:{size}px;background:url({p['img']}/{img}) center/cover;'
+        f'box-shadow:0 14px 34px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3)"></div>'
+        f'<div style="text-align:center;margin-top:12px"><span style="background:rgba(0,0,0,.55);font-size:19px;font-weight:600;padding:4px 12px;border-radius:6px">{lbl}</span></div></div>'
+        for (img, lbl), x, t in zip(pics, xs, tops))
+    tags = "".join(f'<span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:5px 14px;margin-right:8px">{t}</span>' for t in d.get("tags", []))
     return f"""
-<div class="ph" style="background-image:url({p['img']}/{d['img']})"></div>
-<div style="position:absolute;left:0;right:0;bottom:0;height:600px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.38))"></div>
-<div class="credit" style="right:32px;top:32px">photo · {d['credit']}</div>
-<div class="glass" style="position:absolute;left:40px;right:40px;bottom:40px;padding:36px 44px 34px;border-radius:26px">
-  <div style="display:flex;justify-content:space-between;align-items:center">
-    <span style="font-size:18px;font-weight:600;letter-spacing:.18em;opacity:.72">{d['no']:02d} / {total:02d} &nbsp;—&nbsp; {d['en'].upper()}</span>
+<div class="ph" style="background-image:url({p['img']}/{d['bg']});background-position:{d.get('bg_pos','center')};filter:saturate(.8) brightness(.82) contrast(1.05)"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.72) 100%)"></div>
+{cards}
+<div style="position:absolute;right:40px;top:40px;background:rgba(0,0,0,.45);font-size:20px;font-weight:600;padding:6px 16px;border-radius:30px">{d['no']:02d} / {sum(1 for s in p['slides'] if s['kind']=='place'):02d}</div>
+<div style="position:absolute;left:72px;right:72px;bottom:120px;text-shadow:0 2px 10px rgba(0,0,0,.45)">
+  <div style="font-size:24px;font-weight:600;opacity:.9">{d['no']:02d}</div>
+  <div style="display:flex;align-items:baseline;gap:14px;margin-top:2px;flex-wrap:wrap">
+    <span style="font-size:60px;font-weight:700;letter-spacing:-.04em;line-height:1.1">{d['name']}</span>
+    <span style="font-size:26px;font-weight:500;letter-spacing:-.02em;opacity:.92">| {d['near']}</span>
   </div>
-  <div style="font-size:58px;font-weight:700;letter-spacing:-.035em;line-height:1.15;margin-top:14px">{d['name']}</div>
-  <div style="font-size:27px;font-weight:500;letter-spacing:-.02em;line-height:1.45;opacity:.88;margin-top:10px">{d['line']}</div>
-  <div style="height:1px;background:rgba(255,255,255,.24);margin:24px 0 20px"></div>
-  {info}
-  <div style="margin-top:20px;font-size:19px;font-weight:500;letter-spacing:-.01em">{tags}</div>
+  <div style="margin-top:22px;font-size:27px;font-weight:400;letter-spacing:-.025em;line-height:1.55">{d['line']}<br>{d['sub']}</div>
+  <div style="margin-top:20px;font-size:19px;font-weight:500">{tags}</div>
 </div>
+<div style="position:absolute;left:0;right:0;bottom:48px;text-align:center;font-size:24px;font-weight:700;letter-spacing:.04em;opacity:.9">{p['handle'].lstrip('@')}</div>
+<div class="credit" style="left:40px;top:44px">photo · {d['credit']}</div>
 """
 
 
