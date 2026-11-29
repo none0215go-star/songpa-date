@@ -1,0 +1,7 @@
+.env
+__pycache__/
+autodm/sent.json
+content/*/out/*.html
+content/*/out/*.png
+# 블로거 원본 사진은 공개 저장소에 올리지 않음 (렌더링은 로컬/Claude 세션에서)
+content/*/images/

@@ -1,0 +1,24 @@
+name: 인스타그램 자동 게시
+on:
+  schedule:
+    - cron: "13 * * * *"   # 매시 13분마다 '승인 + 예약시간 지난' 콘텐츠 확인
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python tools/publish.py --due
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
+      - run: |
+          git config user.name "songpa-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A content autodm/media_map.json 2>/dev/null; git commit -m "게시 기록" || echo "변경 없음"
+          git push

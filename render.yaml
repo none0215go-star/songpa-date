@@ -1,0 +1,17 @@
+# Render.com 무료 웹서비스로 자동 DM 서버 띄우기 (저장소 연결 시 자동 인식)
+services:
+  - type: web
+    name: songpa-date-autodm
+    runtime: python
+    plan: free
+    buildCommand: pip install requests flask gunicorn
+    startCommand: gunicorn -w 1 -b 0.0.0.0:$PORT autodm.app:app
+    envVars:
+      - key: IG_USER_ID
+        sync: false
+      - key: IG_ACCESS_TOKEN
+        sync: false
+      - key: APP_SECRET
+        sync: false
+      - key: VERIFY_TOKEN
+        sync: false
