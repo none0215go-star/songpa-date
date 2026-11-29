@@ -54,6 +54,16 @@ def fetch_post(key):
             "places": places, "imgs": imgs}
 
 
+def place_instagram(pid):
+    """네이버 플레이스 공식 정보에 등록된 인스타 계정 (없으면 빈 문자열)"""
+    try:
+        t = requests.get(f"https://pcmap.place.naver.com/place/{pid}/home", headers={"User-Agent": UA_PC}, timeout=20).text
+    except Exception:
+        return ""
+    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", t)
+    return m.group(1) if m and m.group(1) not in ("p", "reel", "explore") else ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--area", default="송파구")
@@ -89,13 +99,16 @@ def main():
         s["score"] = round(len(s["posts"]) * 2 + min(s["new_hits"], 6) + 4 * int(s["id"]) / max_id, 2)
     ranked = sorted(shops.values(), key=lambda s: -s["score"])[: a.top]
 
+    for s in ranked:
+        s["instagram"] = place_instagram(s["id"])
+
     out = ROOT / a.out
     out.mkdir(exist_ok=True)
     day = dt.date.today().isoformat()
     (out / f"{day}.json").write_text(json.dumps(ranked, ensure_ascii=False, indent=1), encoding="utf-8")
-    lines = [f"# {a.area} 신상 후보 ({day})", "", "| 순위 | 매장 | 주소 | 블로그 글 | 점수 | 네이버 지도 |", "|---|---|---|---|---|---|"]
+    lines = [f"# {a.area} 신상 후보 ({day})", "", "| 순위 | 매장 | 인스타 | 주소 | 블로그 글 | 점수 | 네이버 지도 |", "|---|---|---|---|---|---|---|"]
     for i, s in enumerate(ranked, 1):
-        lines.append(f"| {i} | {s['name']} | {s['address']} | {len(s['posts'])} | {s['score']} | https://map.naver.com/p/entry/place/{s['id']} |")
+        lines.append(f"| {i} | {s['name']} | {'@' + s['instagram'] if s['instagram'] else '-'} | {s['address']} | {len(s['posts'])} | {s['score']} | https://map.naver.com/p/entry/place/{s['id']} |")
     lines += ["", "## 매장별 참고 글"]
     for s in ranked:
         lines.append(f"\n### {s['name']}")
