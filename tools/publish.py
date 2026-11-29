@@ -20,7 +20,10 @@ ROOT = Path(__file__).resolve().parent.parent
 GRAPH = os.environ.get("GRAPH_BASE", "https://graph.instagram.com/v23.0")
 IG_USER_ID = os.environ.get("IG_USER_ID", "")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
-PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "").rstrip("/")
+# 지정 안 하면 GitHub Actions의 저장소 이름으로 자동 생성 (공개 저장소 raw 주소)
+PUBLIC_BASE_URL = (os.environ.get("PUBLIC_BASE_URL") or (
+    f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main" if os.environ.get("GITHUB_REPOSITORY") else ""
+)).rstrip("/")
 KST = dt.timezone(dt.timedelta(hours=9))
 
 

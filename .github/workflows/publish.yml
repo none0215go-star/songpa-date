@@ -17,7 +17,6 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
       - run: |
           git config user.name "songpa-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A content autodm/media_map.json 2>/dev/null; git commit -m "게시 기록" || echo "변경 없음"

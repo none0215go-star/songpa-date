@@ -51,7 +51,6 @@ post.json 만 만들면 게시물별로 맞는 DM을 알아서 보내요. 아래
 1. github.com 에서 **공개(Public)** 저장소 `songpa-date` 생성 → 이 폴더 업로드
 2. Settings → Secrets and variables → Actions
    - **Secrets**: `IG_USER_ID`, `IG_ACCESS_TOKEN`
-   - **Variables**: `PUBLIC_BASE_URL` = `https://raw.githubusercontent.com/<아이디>/songpa-date/main`
 3. Actions 탭에서 워크플로 사용 허용
 
 ### 3) Meta 개발자 앱 (자동 게시 + 자동 DM용)
@@ -63,7 +62,7 @@ post.json 만 만들면 게시물별로 맞는 DM을 알아서 보내요. 아래
    - 같은 화면의 인스타 계정 ID → `IG_USER_ID`
    - 50일마다 `python3 tools/refresh_token.py` 로 연장
 5. 앱 설정 → 기본 설정의 **앱 시크릿** → `APP_SECRET`
-6. 다른 사람 댓글 알림을 받으려면 앱을 **Live 모드**로 전환 → 개인정보처리방침 URL에 `https://github.com/<아이디>/songpa-date/blob/main/PRIVACY.md` 입력
+6. 다른 사람 댓글 알림을 받으려면 앱을 **Live 모드**로 전환 → 개인정보처리방침 URL에 `https://github.com/none0215go-star/songpa-date/blob/main/PRIVACY.md` 입력
 
 ### 4) 자동 DM 서버 띄우기 (Render.com 무료)
 1. render.com 가입 → **New → Blueprint** → GitHub 저장소 선택 (`render.yaml` 자동 인식)
