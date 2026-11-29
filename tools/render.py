@@ -72,7 +72,6 @@ def place(d, p):
 <div class="ph" style="background-image:url({p['img']}/{d['bg']});background-position:{d.get('bg_pos','center')};filter:saturate(.8) brightness(.82) contrast(1.05)"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.72) 100%)"></div>
 {cards}
-<div style="position:absolute;right:40px;top:40px;background:rgba(0,0,0,.45);font-size:20px;font-weight:600;padding:6px 16px;border-radius:30px">{d['no']:02d} / {sum(1 for s in p['slides'] if s['kind']=='place'):02d}</div>
 <div style="position:absolute;left:72px;right:72px;bottom:120px;text-shadow:0 2px 10px rgba(0,0,0,.45)">
   <div style="font-size:24px;font-weight:600;opacity:.9">{d['no']:02d}</div>
   <div style="display:flex;align-items:baseline;gap:14px;margin-top:2px;flex-wrap:wrap">
