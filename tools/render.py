@@ -126,6 +126,9 @@ def main(post_dir):
     for i in range(1, n + 1):
         Image.open(out / f"slide{i:02d}.png").convert("RGB").save(out / f"slide{i:02d}.jpg", quality=92)
     (out / "caption.txt").write_text(p["caption"], encoding="utf-8")
+    if p.get("captions_multi"):  # 인스타 '여러 캡션'용 (사진별 캡션)
+        (out / "captions_multi.txt").write_text("".join(
+            f"━━━━━━━━ {i}장 캡션 ━━━━━━━━\n{c}\n\n" for i, c in enumerate(p["captions_multi"], 1)), encoding="utf-8")
     print(f"{n}장 렌더링 완료 → {out}")
 
 
