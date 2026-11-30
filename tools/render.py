@@ -92,7 +92,7 @@ def outro(d, p):
         f'<span class="serif" style="font-weight:700;width:60px;color:#E8C27A">{i+1:02d}</span>'
         f'<span style="font-weight:600;width:330px">{n}</span><span style="opacity:.8">{a}</span></div>'
         for i, (n, a) in enumerate(d["list"]))
-    cta = d.get("cta") or f"댓글에 <b style='color:#E8C27A'>'{p['keyword']}'</b> 남기면<br>5곳 지도 + 주차 정보를 DM으로 보내드려요 📩"
+    cta = d.get("cta") or f"댓글에 <b style='color:#E8C27A'>'{p['keyword']}'</b> 남기면<br>{len(d['list'])}곳 지도 + 주차 정보를 DM으로 보내드려요 📩"
     return f"""
 <div class="ph" style="background-image:url({p['img']}/{d['img']})"></div>
 <div style="position:absolute;inset:0;background:rgba(24,19,15,.72)"></div>
@@ -126,6 +126,8 @@ def main(post_dir):
     for i in range(1, n + 1):
         Image.open(out / f"slide{i:02d}.png").convert("RGB").save(out / f"slide{i:02d}.jpg", quality=92)
     (out / "caption.txt").write_text(p["caption"], encoding="utf-8")
+    if p.get("dm"):  # 매니챗에 붙여넣을 DM 문구
+        (out / "manychat_dm.txt").write_text(p["dm"]["message"], encoding="utf-8")
     if p.get("captions_multi"):  # 인스타 '여러 캡션'용 (사진별 캡션)
         (out / "captions_multi.txt").write_text("".join(
             f"━━━━━━━━ {i}장 캡션 ━━━━━━━━\n{c}\n\n" for i, c in enumerate(p["captions_multi"], 1)), encoding="utf-8")
