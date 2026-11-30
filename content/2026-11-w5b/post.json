@@ -80,22 +80,23 @@
    "pics": [
     [
      "crave_f1.jpg",
-     "오늘의 샌드위치"
+     "샌드위치 & 커피"
     ],
     [
      "crave_f2.jpg",
-     "수프"
+     "오늘의 샌드위치"
     ]
    ],
    "near": "백제고분로19길 29, 1층",
-   "line": "요일마다 메뉴가 바뀌는 샌드위치 & 수프",
+   "line": "요일마다 메뉴가 바뀌는 샌드위치 전문점",
    "sub": "월–토 10:00–17:00 · 일 휴무",
    "tags": [
     "#샌드위치",
     "#브런치"
    ],
-   "credit": "blog.naver.com/phdglet · muahtoyou",
-   "pics_top": 470
+   "credit": "blog.naver.com/meokzi · yunqing_house · swih",
+   "pics_top": 80,
+   "pics_size": 270
   },
   {
    "kind": "place",
@@ -107,11 +108,11 @@
    "pics": [
     [
      "sellier_f1.jpg",
-     "커피"
+     "라떼"
     ],
     [
      "sellier_f2.jpg",
-     "디저트"
+     "페이스트리"
     ]
    ],
    "near": "삼학사로 69, 1층",
@@ -121,7 +122,8 @@
     "#필터커피",
     "#작업카페"
    ],
-   "credit": "blog.naver.com/sareum486"
+   "credit": "blog.naver.com/16loves · thatsmine_ · ssy8783",
+   "pics_top": 430
   },
   {
    "name": "까사부사노 송파점",
