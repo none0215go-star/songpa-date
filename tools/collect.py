@@ -20,6 +20,10 @@ UA_PC = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130
 UA_M = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148"
 QUERIES = ["{a} 신상카페", "{a} 신상 베이커리", "{a} 새로 생긴 카페", "송리단길 신상", "잠실 신상카페", "석촌 신상 빵집", "{a} 오픈 카페"]
 NEW_WORDS = ["신상", "오픈", "새로 생긴", "새로생긴", "그랜드 오픈", "가오픈"]
+# 체인점·프랜차이즈는 신상 소개에서 제외 (필요하면 추가)
+CHAINS = ["스타벅스", "투썸", "이디야", "메가커피", "메가MGC", "컴포즈", "빽다방", "할리스", "커피빈", "폴바셋", "파스쿠찌", "엔제리너스",
+          "탐앤탐스", "더벤티", "매머드", "공차", "팀홀튼", "블루보틀", "콩카페", "파리바게뜨", "뚜레쥬르", "던킨", "크리스피", "배스킨", "설빙",
+          "아티제", "카페게이트", "커피나무", "요거프레소", "요거브릭", "드롭탑", "감성커피", "텐퍼센트", "나이스투썸", "노티드", "런던베이글"]
 SKIP_NAMES = ["송리단길", "석촌호수", "롯데월드몰", "방이동 먹자골목"]
 CAFE_WORDS = ["카페", "커피", "베이커리", "빵", "디저트", "케이크", "라떼"]
 
@@ -84,7 +88,7 @@ def main():
     for p in posts:
         blob = p["title"] + " " + p["text"][:3000]
         for pl in p["places"]:
-            if a.area not in pl["address"] or (pl["name"] or "") in SKIP_NAMES:
+            if a.area not in pl["address"] or (pl["name"] or "") in SKIP_NAMES or any(c in (pl["name"] or "") for c in CHAINS):
                 continue
             if not any(w in (pl["name"] or "") + blob for w in CAFE_WORDS):
                 continue
