@@ -81,7 +81,7 @@ def place_info(pid):
     ig = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", t)
     return {
         "name": g("name"), "category": g("category") or "", "address": g("roadAddress") or "",
-        "road": g("road") or "", "instagram": ig.group(1) if ig and ig.group(1) not in ("p", "reel", "explore") else "",
+        "road": g("road") or "", "instagram": ig.group(1) if ig and ig.group(1) not in ("p", "reel", "explore", "share", "stories", "accounts") else "",
         "v": int(g("visitorReviewsTotal", True) or 0), "s": g("visitorReviewsScore", True), "b": int(g("cafeBlogReviewsTotal", True) or 0),
     }
 

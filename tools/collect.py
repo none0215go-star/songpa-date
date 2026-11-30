@@ -61,7 +61,7 @@ def place_instagram(pid):
     except Exception:
         return ""
     m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", t)
-    return m.group(1) if m and m.group(1) not in ("p", "reel", "explore") else ""
+    return m.group(1) if m and m.group(1) not in ("p", "reel", "explore", "share", "stories", "accounts") else ""
 
 
 def main():
