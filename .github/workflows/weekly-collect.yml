@@ -14,7 +14,8 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests
       - run: python tools/collect.py --area 송파구
+      - run: python tools/trending.py weekly   # 송파 매장 리뷰 수 기록 + 지난주 대비 급상승 TOP 5
       - run: |
           git config user.name "songpa-bot"; git config user.email "bot@users.noreply.github.com"
-          git add candidates && git commit -m "이번 주 신상 후보" || echo "변경 없음"
+          git add candidates data && git commit -m "이번 주 신상 후보 + 리뷰 수 기록" || echo "변경 없음"
           git push
