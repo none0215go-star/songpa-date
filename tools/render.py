@@ -106,7 +106,38 @@ def outro(d, p):
 """
 
 
-KIND = {"cover": cover, "place": place, "outro": outro}
+def notice(d, p):
+    """사진 없는 소식 카드 (예고·새 소식). 트리는 CSS로 직접 그림 → 저작권 걱정 없음"""
+    import random
+    random.seed(d.get("no", 0))
+    lights = "".join(
+        f'<div style="position:absolute;left:{x}px;top:{y}px;width:{r}px;height:{r}px;border-radius:50%;background:{c};box-shadow:0 0 {r*3}px {c}"></div>'
+        for x, y, r, c in [(540 + random.randint(-int((yy-170)*0.55), int((yy-170)*0.55)), yy, random.choice([8, 10, 12]),
+                            random.choice(["#FFD98A", "#FFF3C4", "#FF8A8A", "#9EE6B8"])) for yy in [random.randint(230, 760) for _ in range(46)]])
+    tags = "".join(f'<span style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:5px 14px;margin-right:8px">{t}</span>' for t in d.get("tags", []))
+    return f"""
+<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,#21345c 0%,#0e1830 55%,#070c1a 100%)"></div>
+<div style="position:absolute;inset:0;background-image:radial-gradient(#ffffff55 1px,transparent 1.5px);background-size:60px 60px;opacity:.35"></div>
+<div style="position:absolute;left:540px;top:150px;transform:translateX(-50%);font-size:70px;filter:drop-shadow(0 0 18px #FFD98A)">⭐</div>
+<div style="position:absolute;left:0;right:0;top:220px;height:560px;background:linear-gradient(180deg,#2f7a55,#1d5a3d);clip-path:polygon(50% 0,72% 38%,64% 38%,82% 70%,72% 70%,92% 100%,8% 100%,28% 70%,18% 70%,36% 38%,28% 38%)"></div>
+<div style="position:absolute;left:510px;top:780px;width:60px;height:60px;background:#5b3a24"></div>
+{lights}
+<div style="position:absolute;left:72px;top:72px" class="chip"><span style="font-size:24px;padding:8px 20px">{d['badge']}</span></div>
+<div class="credit" style="right:40px;top:44px">{d['credit']}</div>
+<div style="position:absolute;left:72px;right:72px;bottom:120px;text-shadow:0 2px 10px rgba(0,0,0,.45)">
+  <div style="font-size:24px;font-weight:600;opacity:.9">{d['no']:02d}</div>
+  <div style="display:flex;align-items:baseline;gap:14px;margin-top:2px;flex-wrap:wrap">
+    <span style="font-size:60px;font-weight:700;letter-spacing:-.04em;line-height:1.1">{d['name']}</span>
+    <span style="font-size:26px;font-weight:500;letter-spacing:-.02em;opacity:.92">| {d['near']}</span>
+  </div>
+  <div style="margin-top:22px;font-size:27px;font-weight:400;letter-spacing:-.025em;line-height:1.55">{d['line']}<br>{d['sub']}</div>
+  <div style="margin-top:20px;font-size:19px;font-weight:500">{tags}</div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:48px;text-align:center;font-size:24px;font-weight:700;letter-spacing:.04em;opacity:.9">{p['handle'].lstrip('@')}</div>
+"""
+
+
+KIND = {"cover": cover, "place": place, "outro": outro, "notice": notice}
 
 
 def main(post_dir):

@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-tree",
+ "issue": "DEC · CHRISTMAS · 2026",
+ "handle": "@songpa.date",
+ "keyword": "지도",
+ "keyword_aliases": [
+  "지도",
+  "주차",
+  "정보",
+  "예약",
+  "map"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "저장 필수 📌",
+   "title": "잠실에서<br>트리 보러 가기",
+   "sub": "크리스마스 마켓부터 루프탑 카페까지",
+   "credit": "blog.naver.com/wndusv1839"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "롯데타운 크리스마스 마켓",
+   "en": "LOTTE TOWN CHRISTMAS MARKET",
+   "insta": "lotte_worldtower",
+   "near": "롯데월드타워 월드파크",
+   "line": "17m 시계탑 옆 대형 트리, 19세기 영국 콘셉트 마켓",
+   "sub": "11/19–1/3 · 11:30–22:00 · 무료 사전예약 (3차 12/7 오후 2시 오픈)",
+   "tags": [
+    "#크리스마스마켓",
+    "#예약필수"
+   ],
+   "bg": "market_bg.jpg",
+   "pics": [
+    [
+     "market_f1.jpg",
+     "회전목마"
+    ],
+    [
+     "market_f2.jpg",
+     "마켓 거리"
+    ]
+   ],
+   "credit": "blog.naver.com/wndusv1839 · indori_outdori · goon9292"
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "ddd 잠실",
+   "en": "ddd JAMSIL",
+   "insta": "ddd_jamsil",
+   "near": "백제고분로45길 17-3, 4층",
+   "line": "4층 루프탑에서 롯데타워와 트리를 한 컷에",
+   "sub": "해 진 뒤 야경 추천 · 송파나루역 1번 출구",
+   "tags": [
+    "#루프탑",
+    "#롯데타워뷰"
+   ],
+   "bg": "ddd_bg.jpg",
+   "pics": [
+    [
+     "ddd_f1.jpg",
+     "실내 트리"
+    ],
+    [
+     "ddd_f2.jpg",
+     "커피"
+    ]
+   ],
+   "credit": "blog.naver.com/hyang_g_"
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "까사부사노 송파점",
+   "en": "CASA BUSANO",
+   "insta": "casabusano",
+   "near": "백제고분로45길 24, 1층",
+   "line": "길가 코너를 붉게 덮은 장미 트리",
+   "sub": "일몰 이후 방문 추천 · 송파나루역 1번 출구 5분",
+   "tags": [
+    "#장미트리",
+    "#송리단길"
+   ],
+   "bg": "casax_bg.jpg",
+   "pics": [
+    [
+     "casax_f1.jpg",
+     "딸기 디저트 & 라떼"
+    ],
+    [
+     "casax_f2.jpg",
+     "크루아상 샌드위치"
+    ]
+   ],
+   "credit": "blog.naver.com/tsjnote · orangesirena",
+   "pics_top": 90,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "밀빛",
+   "en": "MILLBIT",
+   "insta": "millbit_seoul",
+   "near": "오금로16길 18",
+   "line": "골목 입구 나무 데크 위에 선 대형 트리",
+   "sub": "매일 11:30–21:00 · 송파나루역 1번 출구 7분",
+   "tags": [
+    "#트리카페",
+    "#베이커리"
+   ],
+   "bg": "millbit_bg.jpg",
+   "pics": [
+    [
+     "millbit_f1.jpg",
+     "창가 트리 & 빵"
+    ],
+    [
+     "millbit_f2.jpg",
+     "식빵"
+    ]
+   ],
+   "credit": "blog.naver.com/psua2512"
+  },
+  {
+   "kind": "notice",
+   "no": 5,
+   "name": "성내천 물빛광장",
+   "en": "SEONGNAECHEON",
+   "insta": "",
+   "near": "송파구 오금동 75-4",
+   "line": "송파구가 12월 1일 불을 밝힌 대형 트리와 별빛 조명",
+   "sub": "가로수 반딧불 조명 · 교량 별빛 조명 · 개롱역 1번 출구 5분",
+   "tags": [
+    "#새로생겼어요",
+    "#무료"
+   ],
+   "badge": "NEW · 12월 1일 점등",
+   "credit": "소식 · 송파구시설관리공단 발표"
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "올해 트리,<br>어디서 볼까요?",
+   "list": [
+    [
+     "롯데타운 크리스마스 마켓",
+     "롯데월드타워 월드파크"
+    ],
+    [
+     "ddd 잠실",
+     "백제고분로45길 17-3, 4층"
+    ],
+    [
+     "까사부사노 송파점",
+     "백제고분로45길 24, 1층"
+    ],
+    [
+     "밀빛",
+     "오금로16길 18"
+    ],
+    [
+     "성내천 물빛광장",
+     "송파구 오금동 75-4"
+    ]
+   ],
+   "credit": "blog.naver.com/rang4179",
+   "cta": "댓글에 <b style='color:#E8C27A'>'지도'</b> 남기면<br>트리 명소 지도 + 주차·예약 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "잠실에서 트리 보러 가기 🎄\n💬 댓글에 '지도' 남기면 트리 명소 지도 + 주차·예약 정보 DM으로 보내드려요\n\n1. 롯데타운 크리스마스 마켓 - @lotte_worldtower\n📍 롯데월드타워 월드파크\n시계탑 옆 대형 트리, 3차 예약 12/7 오후 2시\n\n2. ddd 잠실 - @ddd_jamsil\n📍 백제고분로45길 17-3, 4층\n4층 루프탑, 롯데타워와 트리를 한 컷에\n\n3. 까사부사노 송파점 - @casabusano\n📍 백제고분로45길 24, 1층\n길가 코너를 붉게 덮은 장미 트리\n\n4. 밀빛 - @millbit_seoul\n📍 오금로16길 18\n나무 데크 위 대형 트리, 맘모스빵 맛집\n\n5. 성내천 물빛광장\n📍 송파구 오금동 75-4\n12월 1일 새로 불 밝힌 대형 트리\n\n※ 운영 시간·예약 일정은 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#잠실트리 #잠실크리스마스 #크리스마스마켓 #송리단길카페 #송파데이트",
+ "captions_multi": [
+  "잠실에서 트리 보러 가기 🎄\n크리스마스 마켓부터 루프탑 카페, 새로 불 켠 트리까지 저장해두세요 🔖\n\n💬 댓글에 '지도' 남기면 트리 명소 지도 + 주차·예약 정보 DM으로 보내드려요\n\n#잠실트리 #잠실크리스마스 #크리스마스마켓 #송리단길카페 #송파데이트",
+  "📍 롯데타운 크리스마스 마켓 @lotte_worldtower\n•서울특별시 송파구 롯데월드타워 월드파크\n•2026.11.19 ~ 2027.1.3 · 매일 11:30-22:00 (입장 마감 21:30)\n•무료 사전예약 · 3차 예약 12/7(일) 오후 2시 오픈 (12/18~1/3 방문분)\n•매일 18~21시 정각, 롯데월드몰 외벽 크리스마스 타임 쇼\n\n📍 Lotte Town Christmas Market\n• World Park, Lotte World Tower, 300 Olympic-ro, Songpa-gu, Seoul\n• Nov 19 – Jan 3 · Daily 11:30AM-10PM (free reservation)",
+  "📍 ddd 잠실 @ddd_jamsil\n•서울특별시 송파구 백제고분로45길 17-3, 4층\n•해 진 뒤 루프탑 야경 추천\n\n📍 ddd JAMSIL\n• 4F, 17-3, Baekjegobun-ro 45-gil, Songpa-gu, Seoul\n• Rooftop tree with Lotte World Tower view",
+  "📍 까사부사노 송파점 @casabusano\n•서울특별시 송파구 백제고분로45길 24, 1층\n•일몰 이후 트리 조명이 가장 예뻐요\n\n📍 Casa Busano\n• 1F, 24, Baekjegobun-ro 45-gil, Songpa-gu, Seoul\n• Best after sunset",
+  "📍 밀빛 @millbit_seoul\n•서울특별시 송파구 오금로16길 18\n•매일 11:30-21:00\n\n📍 Millbit\n• 18, Ogeum-ro 16-gil, Songpa-gu, Seoul\n• Daily 11:30AM-9PM",
+  "📍 성내천 물빛광장\n•서울특별시 송파구 오금동 75-4\n•12월 1일 점등 · 대형 트리, 가로수 반딧불 조명, 교량 별빛 조명\n\n📍 Seongnaecheon\n• 75-4, Ogeum-dong, Songpa-gu, Seoul\n• Tree lit from Dec 1",
+  "올해 트리, 어디서 볼까요? 🎄\n\n💬 댓글에 '지도' 남기면 지도 + 주차·예약 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 운영 시간·예약 일정은 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🎄 즐거운 연말 되세요!"
+  ],
+  "message": "🎄 잠실 트리 명소 | 지도 & 주차·예약 정보\n\n01 롯데타운 크리스마스 마켓\n🗺 map.naver.com/p/entry/place/2086079093\n🅿️ 롯데월드몰 주차장 (유료) · 잠실역 이용 추천\n\n02 ddd 잠실\n🗺 map.naver.com/p/entry/place/2010605966\n🅿️ 전용 주차 정보 없음 → 석촌호수 공영주차장\n\n03 까사부사노 송파점\n🗺 map.naver.com/p/entry/place/2085327189\n🅿️ 주차 불가 → 송파여성문화회관 · 석촌호수 공영주차장\n\n04 밀빛\n🗺 map.naver.com/p/entry/place/1907537128\n🅿️ 주차 불가 → 송파나루역에서 도보\n\n05 성내천 물빛광장\n🗺 map.naver.com/p/entry/place/507852660\n🅿️ 개롱역 1번 출구 도보 5분 · 오금역 2번 출구 도보 10분\n\n🎟 크리스마스 마켓 3차 예약: 12/7(일) 오후 2시 (네이버 예약 · 무료)\n✨ 롯데월드몰 외벽 크리스마스 타임 쇼: 매일 18~21시 정각\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}
