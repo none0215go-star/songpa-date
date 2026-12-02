@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-cake",
+ "issue": "DEC · CHRISTMAS CAKE · 2026",
+ "handle": "@songpa.date",
+ "keyword": "케이크",
+ "keyword_aliases": [
+  "케이크",
+  "예약",
+  "지도",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "크리스마스 특집 🎄",
+   "title": "송파 크리스마스<br>케이크 예약하기",
+   "sub": "호텔부터 동네 빵집까지, 예약 날짜 정리",
+   "credit": "blog.naver.com/hwaji22"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "소피텔 앰배서더 서울",
+   "en": "SOFITEL · JARDIN D’HIVER",
+   "insta": "sofitelseoul",
+   "near": "잠실로 209, 6층 쟈뎅 디베르",
+   "line": "금빛 트리 케이크 샤팽 앙샹테 13만 · 르 노엘 루즈 11만",
+   "sub": "12/1–31 픽업 · 네이버 예약 (픽업 3일 전 자정까지)",
+   "tags": [
+    "#호텔케이크",
+    "#트리케이크"
+   ],
+   "bg": "sof_bg.jpg",
+   "pics": [
+    [
+     "sof_f1.jpg",
+     "샤팽 앙샹테"
+    ],
+    [
+     "sof_f2.jpg",
+     "르 노엘 루즈"
+    ]
+   ],
+   "credit": "blog.naver.com/cpcat · ssunkong__",
+   "pics_top": 560,
+   "pics_size": 290
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "롯데백화점 잠실점 · 밸런티",
+   "en": "LOTTE DEPT. STORE · balanty",
+   "insta": "",
+   "near": "올림픽로 240, 지하1층",
+   "line": "과일이 빈틈없이 올라간 생크림 케이크",
+   "sub": "과일몽땅 33,000 · 딸기생크림 32,000 (미니 기준) · 현장 구매",
+   "tags": [
+    "#백화점케이크",
+    "#과일케이크"
+   ],
+   "bg": "bal_bg.jpg",
+   "pics": [
+    [
+     "bal_f1.jpg",
+     "과일몽땅생크림"
+    ],
+    [
+     "bal_f2.jpg",
+     "과일 단면"
+    ]
+   ],
+   "credit": "blog.naver.com/chlwl2343",
+   "pics_top": 580,
+   "pics_size": 290
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "화지베이커리",
+   "en": "HWAJI BAKERY",
+   "insta": "hwaji_bakery",
+   "near": "가락로12길 5-28, 1층",
+   "line": "금실딸기 가득 딸기축제 · 초코베리축제",
+   "sub": "12/5–12 예약 시 2,000원 할인 + 토퍼 · 카카오채널 예약",
+   "tags": [
+    "#딸기케이크",
+    "#석촌역"
+   ],
+   "bg": "hwaji_bg.jpg",
+   "pics": [
+    [
+     "hwaji_f1.jpg",
+     "딸기축제"
+    ],
+    [
+     "hwaji_f2.jpg",
+     "초코베리축제"
+    ]
+   ],
+   "credit": "blog.naver.com/hwaji22",
+   "pics_top": 90,
+   "pics_size": 270
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "팻어케이크 잠실본점",
+   "en": "PAT A CAKE",
+   "insta": "_patacake",
+   "near": "백제고분로45길 9, 2층",
+   "line": "빨간 대문 안, 딸기 가득 크리스마스 케이크",
+   "sub": "네이버 예약 12/7(월) · 12/14(월) 오후 2시 오픈",
+   "tags": [
+    "#예약전쟁",
+    "#송리단길"
+   ],
+   "bg": "pata_bg.jpg",
+   "pics": [
+    [
+     "pata_f1.jpg",
+     "크리스마스 트리"
+    ],
+    [
+     "pata_f2.jpg",
+     "망고딸기 케이크"
+    ]
+   ],
+   "credit": "blog.naver.com/myqueen37 · sadacook_life",
+   "pics_top": 120
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "로피",
+   "en": "LOFFEE",
+   "insta": "loffee.cakehaus",
+   "near": "백제고분로45길 3, 2층",
+   "line": "대형 트리 포토존 아래, 딸기 케이크 맛집",
+   "sub": "매일 11:00–22:00 · 홀케이크 네이버 예약",
+   "tags": [
+    "#딸기케이크",
+    "#트리포토존"
+   ],
+   "bg": "loffee_bg.jpg",
+   "pics": [
+    [
+     "loffee_f1.jpg",
+     "딸기 생크림 케이크"
+    ],
+    [
+     "loffee_f2.jpg",
+     "초코 딸기 케이크"
+    ]
+   ],
+   "credit": "blog.naver.com/bandi_jh · softions · all_about_zoe",
+   "pics_top": 100
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "올해 케이크,<br>어디서 예약할까요?",
+   "list": [
+    [
+     "소피텔 앰배서더 서울",
+     "잠실로 209"
+    ],
+    [
+     "롯데백화점 잠실점",
+     "올림픽로 240"
+    ],
+    [
+     "화지베이커리",
+     "가락로12길 5-28"
+    ],
+    [
+     "팻어케이크 잠실본점",
+     "백제고분로45길 9"
+    ],
+    [
+     "로피",
+     "백제고분로45길 3"
+    ]
+   ],
+   "credit": "blog.naver.com/myqueen37",
+   "cta": "댓글에 <b style='color:#E8C27A'>'케이크'</b> 남기면<br>예약 링크 + 픽업 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "송파 크리스마스 케이크, 어디서 예약할까? 🎂🎄\n호텔·백화점·동네 빵집까지 예약 날짜 놓치지 않게 저장해두세요 🔖\n\n💬 댓글에 '케이크' 남기면 예약 링크 + 픽업 정보 DM으로 보내드려요\n\n1. 소피텔 앰배서더 서울 - @sofitelseoul\n📍 잠실로 209, 6층 쟈뎅 디베르\n금빛 트리 케이크 샤팽 앙샹테, 12/1~31 픽업\n\n2. 롯데백화점 잠실점 · 밸런티\n📍 올림픽로 240, 지하1층\n과일이 빈틈없이 올라간 생크림 케이크, 33,000원부터\n\n3. 화지베이커리 - @hwaji_bakery\n📍 가락로12길 5-28, 1층\n금실딸기 딸기축제, 12/5~12 예약 시 할인\n\n4. 팻어케이크 잠실본점 - @_patacake\n📍 백제고분로45길 9, 2층\n12/7·12/14 오후 2시 예약 오픈, 미리 알람 필수\n\n5. 로피 - @loffee.cakehaus\n📍 백제고분로45길 3, 2층\n트리 포토존 + 딸기 생크림 케이크\n\n※ 가격·예약 일정은 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#크리스마스케이크 #송파케이크 #잠실케이크 #크리스마스케이크예약 #송리단길",
+ "captions_multi": [
+  "송파 크리스마스 케이크, 어디서 예약할까? 🎂🎄\n호텔·백화점·동네 빵집까지 예약 날짜 놓치지 않게 저장해두세요 🔖\n\n💬 댓글에 '케이크' 남기면 예약 링크 + 픽업 정보 DM으로 보내드려요\n\n#크리스마스케이크 #송파케이크 #잠실케이크 #크리스마스케이크예약 #송리단길",
+  "📍 소피텔 앰배서더 서울 @sofitelseoul\n•서울특별시 송파구 잠실로 209, 6층 쟈뎅 디베르\n•샤팽 앙샹테 130,000 / 일루미나시옹 120,000 / 르 노엘 루즈 110,000\n•12/1~31 픽업 · 네이버 예약 (픽업 3일 전 23:59까지)\n\n📍 SOFITEL · JARDIN D’HIVER\n• Le Sapin Enchanté ₩130,000 · Pick-up Dec 1–31 (Naver booking)",
+  "📍 롯데백화점 잠실점 · 밸런티\n•서울특별시 송파구 올림픽로 240, 지하1층\n•과일몽땅생크림 33,000 / 딸기생크림 32,000 (미니 기준, 1호 45,000~)\n•식품관 현장 구매 · 크리스마스 당일은 품절 빠름\n\n📍 LOTTE DEPT. STORE · balanty\n• Fruit cream cake from ₩33,000 · Lotte Dept. Store Jamsil B1",
+  "📍 화지베이커리 @hwaji_bakery\n•서울특별시 송파구 가락로12길 5-28, 1층\n•딸기축제 · 초코베리축제 (미니 12cm / 1호 15cm)\n•12/5~12/12 예약 시 2,000원 할인 + 메리크리스마스 토퍼\n•카카오채널 \"화지베이커리\"로 예약 · 픽업 11:00-18:00\n\n📍 HWAJI BAKERY\n• Strawberry cake · ₩2,000 off for orders Dec 5–12",
+  "📍 팻어케이크 잠실본점 @_patacake\n•서울특별시 송파구 백제고분로45길 9, 2층\n•2026 크리스마스 케이크 네이버 예약\n•1차 12/7(월) 오후 2시 · 2차 12/14(월) 오후 2시 오픈\n•인기 디자인은 오픈 직후 품절, 미리 로그인 추천\n\n📍 PAT A CAKE\n• Christmas cake booking opens Dec 7 & 14, 2PM (Naver)",
+  "📍 로피 @loffee.cakehaus\n•서울특별시 송파구 백제고분로45길 3, 2층\n•딸기 생크림 케이크 · 홀케이크 네이버 예약 가능\n•매일 11:00-22:00 (L.O 21:30)\n\n📍 LOFFEE\n• Strawberry cake · Daily 11AM-10PM",
+  "올해 크리스마스 케이크, 어디서 예약할까요? 🎂\n\n💬 댓글에 '케이크' 남기면 예약 링크 + 픽업 정보 DM으로 보내드려요\n같이 먹을 사람 태그해 주세요!\n\n※ 가격·예약 일정은 매장 공지에 따라 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🎂 행복한 크리스마스 되세요!"
+  ],
+  "message": "🎂 송파 크리스마스 케이크 | 예약 & 픽업 정보\n\n01 소피텔 앰배서더 서울\n🗺 map.naver.com/p/entry/place/1434042712\n📅 12/1~31 픽업 · 네이버 예약 (픽업 3일 전 23:59까지)\n🅿️ 호텔 주차장 (유료) · 잠실역 10번 출구 도보 7분\n\n02 롯데백화점 잠실점 · 밸런티\n🗺 map.naver.com/p/entry/place/1603348335\n📅 식품관 현장 구매 · 크리스마스 당일은 품절 빠름\n🅿️ 롯데백화점 주차장 (구매 시 할인) · 잠실역 직결\n\n03 화지베이커리\n🗺 map.naver.com/p/entry/place/2065000625\n📅 카카오채널 \"화지베이커리\"로 예약 · 픽업 11:00-18:00\n🅿️ 주차 정보 없음 · 석촌역·송파역 도보\n\n04 팻어케이크 잠실본점\n🗺 map.naver.com/p/entry/place/1540091901\n📅 인기 디자인은 오픈 직후 품절, 미리 로그인 추천\n🅿️ 주차 어려움 → 송파나루역 1번 출구 도보\n\n05 로피\n🗺 map.naver.com/p/entry/place/2047717646\n📅 매일 11:00-22:00 (L.O 21:30)\n🅿️ 주차 불가 → 송파나루역 1번 출구\n\n⏰ 팻어케이크 12/7(월)·12/14(월) 오후 2시 / 화지베이커리 할인 12/5~12\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}
