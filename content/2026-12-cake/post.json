@@ -81,8 +81,8 @@
    "en": "LOTTE HOTEL WORLD · DELICA HANS",
    "insta": "",
    "near": "올림픽로 240, 1층",
-   "line": "금빛 장식을 층층이 쌓은 골든 화이트 트리 18만",
-   "sub": "산타클로스 12만 · 노엘 9.5만 · 예약 12/1~ · 픽업 12/14–25",
+   "line": "골든 화이트 트리 18만 · 산타클로스 12만",
+   "sub": "노엘 케이크 9.5만 · 예약 12/1~ · 픽업 12/14–25",
    "tags": [
     "#호텔케이크",
     "#롯데호텔"
@@ -91,16 +91,16 @@
    "pics": [
     [
      "lot_f1.jpg",
-     "산타클로스"
+     "골든 화이트 트리"
     ],
     [
      "lot_f2.jpg",
-     "노엘 케이크"
+     "산타클로스"
     ]
    ],
-   "credit": "blog.naver.com/gorgeousyj",
-   "pics_top": 90,
-   "pics_size": 260
+   "credit": "blog.naver.com/blue2slb · gorgeousyj",
+   "pics_top": 110,
+   "pics_size": 270
   },
   {
    "kind": "place",
