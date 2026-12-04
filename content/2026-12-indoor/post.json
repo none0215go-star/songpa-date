@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-indoor",
+ "issue": "DEC · INDOOR DATE · 2026",
+ "handle": "@songpa.date",
+ "keyword": "데이트",
+ "keyword_aliases": [
+  "데이트",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "추운 날 데이트 💍",
+   "title": "추운 날엔<br>잠실 실내 데이트",
+   "sub": "커플링·향수 만들기부터 물멍 카페까지",
+   "credit": "blog.naver.com/newzip48"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "반지공방 드뷔엔",
+   "en": "DEBUT BIEN",
+   "insta": "debut_bien",
+   "near": "백제고분로45길 34, 502호",
+   "line": "당일 수령 커플링, 세상에 하나뿐인 반지 만들기",
+   "sub": "원데이클래스 1인 7만~ · 매일 11:00–19:00 · 네이버 예약",
+   "tags": [
+    "#커플링",
+    "#반지공방"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [
+    [
+     "p1_f1.jpg",
+     "직접 만든 반지"
+    ],
+    [
+     "p1_f2.jpg",
+     "반지 디자인 샘플"
+    ]
+   ],
+   "credit": "blog.naver.com/annasthisandthat · newzip48",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "라오크 향수공방",
+   "en": "LAoC PERFUME STUDIO",
+   "insta": "laoc_perfume",
+   "near": "오금로16길 16, 지하1층",
+   "line": "둘만의 향을 담는 향수 만들기 클래스",
+   "sub": "매일 12:00–20:00 · 클래스 약 1시간 · 송리단길",
+   "tags": [
+    "#향수공방",
+    "#송리단길"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "향료 바"
+    ],
+    [
+     "p2_f2.jpg",
+     "완성 향수"
+    ]
+   ],
+   "credit": "blog.naver.com/rimii1 · with_moment_",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "드링킹드로잉 미술공방",
+   "en": "DRINKING DRAWING",
+   "insta": "drinkingdrawing",
+   "near": "백제고분로42길 8, 지하1층",
+   "line": "반려동물 사진으로 그리는 아크릴화 원데이클래스",
+   "sub": "아크릴화 3.5만~ · 매일 13:00–21:00 · 석촌역 3번 출구",
+   "tags": [
+    "#원데이클래스",
+    "#그림그리기"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "아크릴화 완성작"
+    ],
+    [
+     "p3_f2.jpg",
+     "반려동물 그림"
+    ]
+   ],
+   "credit": "blog.naver.com/ch05030 · surlmalt",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "플라비",
+   "en": "FLA.B",
+   "insta": "fla.b_",
+   "near": "백제고분로45길 5, 지하1층",
+   "line": "벚꽃 가득한 공방에서 커플 팔찌 만들기",
+   "sub": "원데이클래스 · 송리단길 · 네이버 예약",
+   "tags": [
+    "#팔찌만들기",
+    "#커플템"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [
+    [
+     "p4_f1.jpg",
+     "비즈 셀렉션"
+    ],
+    [
+     "p4_f2.jpg",
+     "팔찌 만들기"
+    ]
+   ],
+   "credit": "blog.naver.com/pcsong812 · everyhappyday66",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "아쿠아가든카페 롯데월드몰점",
+   "en": "AQUA GARDEN CAFE",
+   "insta": "aquagarden_korea",
+   "near": "올림픽로 300, 롯데월드몰 지하1층",
+   "line": "수조 속 정원 옆에서 즐기는 물멍 카페",
+   "sub": "아메리카노 9,500 (관람 포함) · 1인 1음료 · 10:30–22:00",
+   "tags": [
+    "#물멍",
+    "#롯데월드몰"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "수조 정원"
+    ],
+    [
+     "p5_f2.jpg",
+     "물멍 좌석"
+    ]
+   ],
+   "credit": "blog.naver.com/cold_gunn · luluyeony",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "이번 주말 데이트,<br>뭐 하고 놀까요?",
+   "list": [
+    [
+     "반지공방 드뷔엔",
+     "백제고분로45길 34"
+    ],
+    [
+     "라오크",
+     "오금로16길 16"
+    ],
+    [
+     "드링킹드로잉",
+     "백제고분로42길 8"
+    ],
+    [
+     "플라비",
+     "백제고분로45길 5"
+    ],
+    [
+     "아쿠아가든카페",
+     "올림픽로 300"
+    ]
+   ],
+   "credit": "blog.naver.com/luluyeony",
+   "cta": "댓글에 <b style='color:#E8C27A'>'데이트'</b> 남기면<br>예약 링크 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "추운 날엔 잠실 실내 데이트 💍🎨\n커플링·향수·그림 만들기부터 물멍 카페까지, 데이트 코스 저장해두세요 🔖\n\n💬 댓글에 '데이트' 남기면 예약 링크 + 주차 정보 DM으로 보내드려요\n\n1. 반지공방 드뷔엔 - @debut_bien\n📍 백제고분로45길 34, 502호\n당일 수령 커플링 만들기\n\n2. 라오크 향수공방 - @laoc_perfume\n📍 오금로16길 16, 지하1층\n둘만의 향 담는 향수 만들기\n\n3. 드링킹드로잉 미술공방 - @drinkingdrawing\n📍 백제고분로42길 8, 지하1층\n반려동물 그림 그리는 아크릴화 클래스\n\n4. 플라비 - @fla.b_\n📍 백제고분로45길 5, 지하1층\n벚꽃 공방에서 커플 팔찌 만들기\n\n5. 아쿠아가든카페 롯데월드몰점 - @aquagarden_korea\n📍 올림픽로 300, 롯데월드몰 지하1층\n수조 정원 물멍 카페, 관람료 포함\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#잠실데이트 #실내데이트 #송리단길공방 #잠실원데이클래스 #커플링만들기",
+ "captions_multi": [
+  "추운 날엔 잠실 실내 데이트 💍🎨\n커플링·향수·그림 만들기부터 물멍 카페까지, 데이트 코스 저장해두세요 🔖\n\n💬 댓글에 '데이트' 남기면 예약 링크 + 주차 정보 DM으로 보내드려요\n\n#잠실데이트 #실내데이트 #송리단길공방 #잠실원데이클래스 #커플링만들기",
+  "📍 반지공방 드뷔엔 @debut_bien\n•서울특별시 송파구 백제고분로45길 34, 502호\n•원데이클래스 (1인) Modern 70,000~90,000 / Classic 120,000~140,000\n•매일 11:00-19:00 · 네이버 예약 · 당일 수령\n\n📍 Debut Bien\n• Make your own couple rings · Same-day pick-up",
+  "📍 라오크 향수공방 @laoc_perfume\n•서울특별시 송파구 오금로16길 16, 지하1층\n•나만의 향수 만들기 (클래스 약 1시간)\n•매일 12:00-20:00 · 예약 가능 · 단체 가능\n\n📍 LAoC PERFUME STUDIO\n• Perfume-making class on Songridan-gil",
+  "📍 드링킹드로잉 미술공방 @drinkingdrawing\n•서울특별시 송파구 백제고분로42길 8, 지하1층\n•아크릴화 원데이클래스 35,000~50,000\n•매일 13:00-21:00 (휴게 15-16시, 18-19시) · 네이버 예약\n•그리고 싶은 사진 준비해 가기\n\n📍 Drinking Drawing\n• Acrylic painting one-day class near Seokchon Stn.",
+  "📍 플라비 @fla.b_\n•서울특별시 송파구 백제고분로45길 5, 지하1층\n•비즈·팔찌 원데이클래스\n•송리단길 · 네이버 예약\n\n📍 Fla.B\n• Bracelet-making studio on Songridan-gil",
+  "📍 아쿠아가든카페 롯데월드몰점 @aquagarden_korea\n•서울특별시 송파구 올림픽로 300, 롯데월드몰 지하1층\n•음료 가격에 관람료 포함 (아메리카노 9,500) · 1인 1음료 필수\n•매일 10:30-22:00 (L.O 21:30)\n\n📍 Aqua Garden Cafe\n• Aquarium garden café · Daily 10:30AM-10PM",
+  "이번 주말 데이트, 뭐 하고 놀까요?\n\n💬 댓글에 '데이트' 남기면 예약 링크 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 💍 행복한 데이트 되세요!"
+  ],
+  "message": "💍 잠실 실내 데이트 | 지도 & 주차 정보\n\n01 반지공방 드뷔엔\n🗺 map.naver.com/p/entry/place/2019407977\n🅿️ 주차 별도 확인 → 송파여성문화회관 주차장\n\n02 라오크 향수공방\n🗺 map.naver.com/p/entry/place/1227525829\n🅿️ 주차 불가 → 송파여성문화회관 주차장 (1시간 1,800원)\n\n03 드링킹드로잉 미술공방\n🗺 map.naver.com/p/entry/place/1087061597\n🅿️ 주차 가능\n\n04 플라비\n🗺 map.naver.com/p/entry/place/1701777760\n🅿️ 주차 정보 없음 · 송파나루역 도보\n\n05 아쿠아가든카페 롯데월드몰점\n🗺 map.naver.com/p/entry/place/1289070154\n🅿️ 롯데월드몰 주차장 (구매 시 할인)\n\n💡 공방은 대부분 네이버 예약제예요. 주말 오후는 미리 예약하고 가세요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}

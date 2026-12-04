@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-soup",
+ "issue": "DEC · WINTER SOUP · 2026",
+ "handle": "@songpa.date",
+ "keyword": "국물",
+ "keyword_aliases": [
+  "국물",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "추운 날 저장 🥣",
+   "title": "추운 날엔<br>송파 뜨끈한 국물",
+   "sub": "24시간 국밥부터 바지락 칼국수까지",
+   "credit": "blog.naver.com/urelle"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "보승회관 방이점",
+   "en": "BOSEUNG HALL",
+   "insta": "boseunghall",
+   "near": "오금로 101, 1층",
+   "line": "24시간 열려 있는 순대국밥 · 뼈해장국",
+   "sub": "연중무휴 24시간 · 순대항정수육 정식 · 매장 앞 주차",
+   "tags": [
+    "#24시간",
+    "#순대국밥"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [
+    [
+     "p1_f1.jpg",
+     "순대국밥"
+    ],
+    [
+     "p1_f2.jpg",
+     "뽀얀 국물"
+    ]
+   ],
+   "credit": "blog.naver.com/hpocky · jotang83",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "안목 잠실",
+   "en": "ANMOK",
+   "insta": "anmok_official_",
+   "near": "오금로 105, 1층",
+   "line": "부산 남천동에서 온 미쉐린 돼지국밥",
+   "sub": "돼지국밥 1.3만 · 평일 10:00–01:00 · 주말 09:00–",
+   "tags": [
+    "#돼지국밥",
+    "#캐치테이블"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "돼지국밥"
+    ],
+    [
+     "p2_f2.jpg",
+     "순대"
+    ]
+   ],
+   "credit": "blog.naver.com/wlswnfhrm21 · urelle",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "청와옥 본점",
+   "en": "CHEONGWAOK",
+   "insta": "cheongwaok",
+   "near": "위례성대로 48, 1층",
+   "line": "백반기행에 나온 블루리본 순대국밥",
+   "sub": "매일 08:00–22:00 · 브레이크 없음 · 발렛 2,000원",
+   "tags": [
+    "#블루리본",
+    "#순대국밥"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "순대국밥"
+    ],
+    [
+     "p3_f2.jpg",
+     "반찬"
+    ]
+   ],
+   "credit": "blog.naver.com/luv2017_ · hansion741",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "더빛남",
+   "en": "THE VIET NAM",
+   "insta": "the_viet_nam_",
+   "near": "오금로18길 5, 104호",
+   "line": "또간집에 나온 송리단길 양지 쌀국수",
+   "sub": "양지 쌀국수 1.1만 · 11:00–20:00 (브레이크 14:30–17:00)",
+   "tags": [
+    "#쌀국수",
+    "#송리단길"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [
+    [
+     "p4_f1.jpg",
+     "양지 쌀국수"
+    ],
+    [
+     "p4_f2.jpg",
+     "쌀국수 한 젓가락"
+    ]
+   ],
+   "credit": "blog.naver.com/assalabiyaa · hibi05",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "황도바지락칼국수",
+   "en": "HWANGDO KALGUKSU",
+   "insta": "",
+   "near": "백제고분로 358",
+   "line": "바지락 듬뿍 칼국수에 보리밥 무한리필",
+   "sub": "칼국수 1.2만 · 매일 10:00–22:00 · 발렛 무료",
+   "tags": [
+    "#칼국수",
+    "#석촌역"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "바지락 칼국수"
+    ],
+    [
+     "p5_f2.jpg",
+     "왕만두"
+    ]
+   ],
+   "credit": "blog.naver.com/luck_hyxxn",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "오늘 같은 날,<br>국물 한 그릇 어때요?",
+   "list": [
+    [
+     "보승회관",
+     "오금로 101"
+    ],
+    [
+     "안목 잠실",
+     "오금로 105"
+    ],
+    [
+     "청와옥 본점",
+     "위례성대로 48"
+    ],
+    [
+     "더빛남",
+     "오금로18길 5"
+    ],
+    [
+     "황도바지락칼국수",
+     "백제고분로 358"
+    ]
+   ],
+   "credit": "blog.naver.com/luv2017_",
+   "cta": "댓글에 <b style='color:#E8C27A'>'국물'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "추운 날엔 송파 뜨끈한 국물 🥣\n국밥·칼국수·쌀국수까지, 몸 녹이는 한 그릇 저장해두세요 🔖\n\n💬 댓글에 '국물' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 보승회관 방이점 - @boseunghall\n📍 오금로 101, 1층\n24시간 순대국밥, 늦은 밤에도 OK\n\n2. 안목 잠실 - @anmok_official_\n📍 오금로 105, 1층\n부산에서 온 돼지국밥, 새벽 1시까지\n\n3. 청와옥 본점 - @cheongwaok\n📍 위례성대로 48, 1층\n블루리본 순대국밥, 아침 8시 오픈\n\n4. 더빛남 - @the_viet_nam_\n📍 오금로18길 5, 104호\n또간집 쌀국수, 진한 양지 국물\n\n5. 황도바지락칼국수\n📍 백제고분로 358\n바지락 듬뿍 칼국수, 발렛 무료\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파맛집 #잠실국밥 #방이동맛집 #칼국수맛집 #겨울맛집",
+ "captions_multi": [
+  "추운 날엔 송파 뜨끈한 국물 🥣\n국밥·칼국수·쌀국수까지, 몸 녹이는 한 그릇 저장해두세요 🔖\n\n💬 댓글에 '국물' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#송파맛집 #잠실국밥 #방이동맛집 #칼국수맛집 #겨울맛집",
+  "📍 보승회관 방이점 @boseunghall\n•서울특별시 송파구 오금로 101, 1층\n•순대국밥 · 뼈해장국 · 순대항정수육 정식\n•매일 24시간, 연중무휴 · 단체 이용 가능\n•잠실역 10번 출구 도보 8분\n\n📍 Boseung Hall\n• 24-hour sundae gukbap · Open every day",
+  "📍 안목 잠실 @anmok_official_\n•서울특별시 송파구 오금로 105, 1층\n•부산 남천동에서 시작한 돼지국밥 전문점\n•평일 10:00-01:00 / 주말 09:00-01:00 (L.O 00:00)\n•캐치테이블 웨이팅\n\n📍 Anmok\n• Busan-style pork gukbap · 10AM-1AM",
+  "📍 청와옥 본점 @cheongwaok\n•서울특별시 송파구 위례성대로 48, 1층\n•순대국밥 · 블루리본 · 백반기행 방영\n•매일 08:00-22:00 (L.O 21:10) · 브레이크타임 없음\n•웨이팅 있음, 포장 가능\n\n📍 Cheongwaok\n• Blue Ribbon sundae gukbap · Daily 8AM-10PM",
+  "📍 더빛남 @the_viet_nam_\n•서울특별시 송파구 오금로18길 5, 104호\n•양지 쌀국수 11,000\n•11:00-20:00 · 브레이크 14:30-17:00 · 키오스크 주문\n•평일에도 웨이팅 있음\n\n📍 The Viet Nam\n• Beef brisket pho on Songridan-gil",
+  "📍 황도바지락칼국수\n•서울특별시 송파구 백제고분로 358\n•바지락 칼국수 12,000 / 왕만두 7,000 · 보리밥 무한리필\n•매일 10:00-22:00 (방문 전 브레이크 확인)\n\n📍 Hwangdo Kalguksu\n• Clam kalguksu near Seokchon Stn. · Free valet",
+  "오늘 같은 날, 국물 한 그릇 어때요?\n\n💬 댓글에 '국물' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🥣 따뜻한 하루 보내세요!"
+  ],
+  "message": "🥣 송파 뜨끈한 국물 맛집 | 지도 & 주차 정보\n\n01 보승회관 방이점\n🗺 map.naver.com/p/entry/place/1148955093\n🅿️ 매장 앞 주차 가능 (방문 전 확인)\n\n02 안목 잠실\n🗺 map.naver.com/p/entry/place/2145826585\n🅿️ 매장 앞 3~5대 · 만차 시 효창플라자 주차장(유료)\n\n03 청와옥 본점\n🗺 map.naver.com/p/entry/place/1111611853\n🅿️ 건물 뒤 발렛 2,000원 (2시간) · 맞은편 공영주차장\n\n04 더빛남\n🗺 map.naver.com/p/entry/place/1145587166\n🅿️ 근처 공영주차장 이용\n\n05 황도바지락칼국수\n🗺 map.naver.com/p/entry/place/18483980\n🅿️ 매장 앞 발렛 (식사 시간 무료)\n\n💡 점심 12시~1시는 웨이팅이 있어요. 안목·청와옥은 캐치테이블 원격 줄서기가 편해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}

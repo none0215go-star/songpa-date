@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-bakery",
+ "issue": "DEC · BAKERY · 2026",
+ "handle": "@songpa.date",
+ "keyword": "빵",
+ "keyword_aliases": [
+  "빵",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "빵지순례 저장 🥐",
+   "title": "송파 빵지순례,<br>여기부터 도장깨기",
+   "sub": "루프탑 소금빵부터 월수금만 여는 빵집까지",
+   "credit": "blog.naver.com/mtr_1105"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "오쿠쿠베이커리 잠실본점",
+   "en": "OKUKU BAKERY",
+   "insta": "okuku_bakery",
+   "near": "백제고분로 459",
+   "line": "노란 공간 가득, 월드챔피언 소금빵",
+   "sub": "루프탑 있는 베이커리 카페 · 숙성우유 라떼",
+   "tags": [
+    "#소금빵",
+    "#루프탑"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [
+    [
+     "p1_f1.jpg",
+     "소금빵"
+    ],
+    [
+     "p1_f2.jpg",
+     "초코 페이스트리"
+    ]
+   ],
+   "credit": "blog.naver.com/rnjsalsdudd · best7441",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "쥬뗑뷔뜨",
+   "en": "JE T'INVITE",
+   "insta": "je_tinvite",
+   "near": "백제고분로40길 16, 1층",
+   "line": "붉은 나무문 코너, 인생 바게트 샌드위치",
+   "sub": "바게트 샌드위치 1.15만 · 단호박 크림치즈 깜빠뉴 8,400",
+   "tags": [
+    "#바게트",
+    "#석촌"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "바게트"
+    ],
+    [
+     "p2_f2.jpg",
+     "깜빠뉴 & 스콘"
+    ]
+   ],
+   "credit": "blog.naver.com/cobuck · fenorchid815",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "효모",
+   "en": "HYOMO",
+   "insta": "jamsilhyomo",
+   "near": "석촌호수로12길 20, 1층",
+   "line": "월·수·금만 여는 줄서는 빵집",
+   "sub": "앙버터 6,000 · 무화과통밀 5,500 · 11시부터 소진 시까지",
+   "tags": [
+    "#줄서는빵집",
+    "#잠실새내"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "식사빵"
+    ],
+    [
+     "p3_f2.jpg",
+     "초코 캄파뉴"
+    ]
+   ],
+   "credit": "blog.naver.com/joorecord_",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "우스블랑 잠실",
+   "en": "OURS BLANC",
+   "insta": "oursblanc_jamsil",
+   "near": "송파대로49길 58, 1층",
+   "line": "석촌호수 옆, 원목 진열대 가득한 베이커리 카페",
+   "sub": "식사빵 · 샌드위치 · 석촌고분역 근처",
+   "tags": [
+    "#베이커리카페",
+    "#석촌호수"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [
+    [
+     "p4_f1.jpg",
+     "샌드위치 플레이트"
+    ],
+    [
+     "p4_f2.jpg",
+     "디저트"
+    ]
+   ],
+   "credit": "blog.naver.com/cure15 · haseulharu",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "르빵 송파점",
+   "en": "LE PAIN",
+   "insta": "lepain_seoul",
+   "near": "백제고분로41길 12",
+   "line": "송리단길 터줏대감, 밤식빵과 명란 바게트",
+   "sub": "카이막 6,900 · 소금빵 3,500 · 명란 바게트 4,900",
+   "tags": [
+    "#밤식빵",
+    "#송리단길"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "명란 바게트"
+    ],
+    [
+     "p5_f2.jpg",
+     "카이막"
+    ]
+   ],
+   "credit": "blog.naver.com/gkr4519",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "이번 주 빵지순례,<br>어디부터 갈까요?",
+   "list": [
+    [
+     "오쿠쿠베이커리",
+     "백제고분로 459"
+    ],
+    [
+     "쥬뗑뷔뜨",
+     "백제고분로40길 16"
+    ],
+    [
+     "효모",
+     "석촌호수로12길 20"
+    ],
+    [
+     "우스블랑 잠실",
+     "송파대로49길 58"
+    ],
+    [
+     "르빵 송파점",
+     "백제고분로41길 12"
+    ]
+   ],
+   "credit": "blog.naver.com/cure15",
+   "cta": "댓글에 <b style='color:#E8C27A'>'빵'</b> 남기면<br>지도 + 영업일 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "송파 빵지순례, 여기부터 도장깨기 🥐🥖\n소금빵·바게트·식사빵까지 빵순이 필수 저장 🔖\n\n💬 댓글에 '빵' 남기면 지도 + 영업일 정보 DM으로 보내드려요\n\n1. 오쿠쿠베이커리 잠실본점 - @okuku_bakery\n📍 백제고분로 459\n노란 공간 소금빵 맛집, 루프탑까지\n\n2. 쥬뗑뷔뜨 - @je_tinvite\n📍 백제고분로40길 16, 1층\n붉은 나무문 빵집, 인생 바게트 샌드위치\n\n3. 효모 - @jamsilhyomo\n📍 석촌호수로12길 20, 1층\n월수금만 여는 줄서는 빵집\n\n4. 우스블랑 잠실 - @oursblanc_jamsil\n📍 송파대로49길 58, 1층\n원목 진열대 가득한 베이커리 카페\n\n5. 르빵 송파점 - @lepain_seoul\n📍 백제고분로41길 12\n송리단길 터줏대감 밤식빵 맛집\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파빵집 #잠실빵집 #송리단길베이커리 #빵지순례 #소금빵맛집",
+ "captions_multi": [
+  "송파 빵지순례, 여기부터 도장깨기 🥐🥖\n소금빵·바게트·식사빵까지 빵순이 필수 저장 🔖\n\n💬 댓글에 '빵' 남기면 지도 + 영업일 정보 DM으로 보내드려요\n\n#송파빵집 #잠실빵집 #송리단길베이커리 #빵지순례 #소금빵맛집",
+  "📍 오쿠쿠베이커리 잠실본점 @okuku_bakery\n•서울특별시 송파구 백제고분로 459\n•소금빵 · 숙성우유 라떼 · 루프탑 좌석\n•송파나루역 도보\n\n📍 Okuku Bakery\n• Salt-bread bakery café with a rooftop",
+  "📍 쥬뗑뷔뜨 @je_tinvite\n•서울특별시 송파구 백제고분로40길 16, 1층\n•바게트 샌드위치 11,500 (주문 즉시 제작) / 단호박 크림치즈 깜빠뉴 8,400\n•크림치즈 무화과 바게트 · 마카다미아 초코스콘\n\n📍 Je T'Invite\n• French boulangerie · Famous baguette sandwich",
+  "📍 효모 @jamsilhyomo\n•서울특별시 송파구 석촌호수로12길 20, 1층\n•앙버터 6,000 / 무화과통밀 5,500 / 단호박치즈 6,200\n•월·수·금만 영업 · 11:00~소진 시까지\n\n📍 Hyomo\n• Open Mon, Wed, Fri only · From 11AM until sold out",
+  "📍 우스블랑 잠실 @oursblanc_jamsil\n•서울특별시 송파구 송파대로49길 58, 1층\n•식사빵 · 샌드위치 · 디저트\n•석촌호수·석촌고분역 근처 베이커리 카페\n\n📍 Ours Blanc\n• Bakery café near Seokchon Lake",
+  "📍 르빵 송파점 @lepain_seoul\n•서울특별시 송파구 백제고분로41길 12\n•카이막 6,900 / 소금빵 3,500 / 명란 바게트 4,900\n•매일 10:00-20:50\n\n📍 Le Pain\n• Songridan-gil bakery · Daily 10AM-8:50PM",
+  "이번 주 빵지순례, 어디부터 갈까요?\n\n💬 댓글에 '빵' 남기면 지도 + 영업일 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🥐 맛있는 빵지순례 되세요!"
+  ],
+  "message": "🥐 송파 빵지순례 | 지도 & 영업일 정보\n\n01 오쿠쿠베이커리 잠실본점\n🗺 map.naver.com/p/entry/place/1800831323\n🅿️ 주차 정보 없음 · 송파나루역 도보\n\n02 쥬뗑뷔뜨\n🗺 map.naver.com/p/entry/place/1066945852\n🅿️ 주차 어려움 · 석촌역 도보\n\n03 효모\n🗺 map.naver.com/p/entry/place/1962246791\n🅿️ 인근 공영주차장 이용\n\n04 우스블랑 잠실\n🗺 map.naver.com/p/entry/place/2085024247\n🅿️ 주차 정보 없음 · 석촌고분역 도보\n\n05 르빵 송파점\n🗺 map.naver.com/p/entry/place/30889786\n🅿️ 주차 정보 없음 · 석촌역 도보\n\n💡 효모는 월·수·금만 열고 빵이 다 팔리면 일찍 닫아요. 오전에 가는 걸 추천해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}

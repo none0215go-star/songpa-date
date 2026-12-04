@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-wine",
+ "issue": "DEC · WINE BAR · 2026",
+ "handle": "@songpa.date",
+ "keyword": "와인",
+ "keyword_aliases": [
+  "와인",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "연말 2차 저장 🍷",
+   "title": "송파 와인바,<br>연말엔 한 잔 더",
+   "sub": "레코드바부터 145m 야경 와인까지",
+   "credit": "blog.naver.com/sb3619"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "오르베",
+   "en": "ORVET",
+   "insta": "orvet_bistro",
+   "near": "백제고분로48길 4-27, 1층",
+   "line": "트리 불빛 아래 작은 와인 비스트로",
+   "sub": "화–일 17:00–01:00 · 월요일 휴무 · 송파나루역",
+   "tags": [
+    "#와인비스트로",
+    "#데이트"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [
+    [
+     "p1_f1.jpg",
+     "리스 걸린 입구"
+    ],
+    [
+     "p1_f2.jpg",
+     "바 테이블"
+    ]
+   ],
+   "credit": "blog.naver.com/sb3619 · flowers_ssbb · edda2176",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "로만티쿠스",
+   "en": "ROMANTICUS",
+   "insta": "romanti_cus",
+   "near": "올림픽로 340, 지하1층",
+   "line": "와인 한 병 1.5만부터, 잠실역 앞 숨은 와인바",
+   "sub": "바틀 15,000–58,000 · 치즈 플레이트 · 잠실역 근처",
+   "tags": [
+    "#가성비와인",
+    "#잠실역"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "치즈 플레이트"
+    ],
+    [
+     "p2_f2.jpg",
+     "커튼 아래 테이블"
+    ]
+   ],
+   "credit": "blog.naver.com/haemin0000",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "코르크서울 레코드바",
+   "en": "CORK SEOUL",
+   "insta": "corkseoul",
+   "near": "백제고분로45길 22, 201호",
+   "line": "붉은 벽과 LP 음악, 송리단길 레코드 와인바",
+   "sub": "월–목 18:00–01:00 · 금·토 16:00–02:00 · 일 16:00–",
+   "tags": [
+    "#레코드바",
+    "#송리단길"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "샤퀴테리 플래터"
+    ],
+    [
+     "p3_f2.jpg",
+     "LP 레코드"
+    ]
+   ],
+   "credit": "blog.naver.com/yuyuyu1027 · ineepeace",
+   "pics_top": 560,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "그린퍼센트",
+   "en": "GREEN PERCENT",
+   "insta": "greenpercent_",
+   "near": "백제고분로40길 23, 1층",
+   "line": "빨간 리본 걸린 창가, 슈바인학센에 레드 와인",
+   "sub": "제주 슈바인학센 3.9만 · 부라타 2.2만 · 바틀 1병 필수",
+   "tags": [
+    "#연말분위기",
+    "#석촌역"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [
+    [
+     "p4_f1.jpg",
+     "밤의 외관"
+    ],
+    [
+     "p4_f2.jpg",
+     "창가 자리"
+    ]
+   ],
+   "credit": "blog.naver.com/power910510 · sunny__view",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "미드나잇145 롯데월드타워점",
+   "en": "MIDNIGHT 145",
+   "insta": "",
+   "near": "올림픽로 300, 롯데월드타워 31층",
+   "line": "지상 145m 야경을 보며 즐기는 와인 뷔페",
+   "sub": "롯데월드타워 31층 · 운영 요일·시간은 방문 전 확인",
+   "tags": [
+    "#야경",
+    "#와인뷔페"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "와인 셀렉션"
+    ],
+    [
+     "p5_f2.jpg",
+     "안주 뷔페"
+    ]
+   ],
+   "credit": "blog.naver.com/xxgd75x · tngml180527",
+   "pics_top": 110,
+   "pics_size": 250
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "오늘 밤 한 잔,<br>어디서 할까요?",
+   "list": [
+    [
+     "오르베",
+     "백제고분로48길 4-27"
+    ],
+    [
+     "로만티쿠스",
+     "올림픽로 340"
+    ],
+    [
+     "코르크서울",
+     "백제고분로45길 22"
+    ],
+    [
+     "그린퍼센트",
+     "백제고분로40길 23"
+    ],
+    [
+     "미드나잇145",
+     "올림픽로 300"
+    ]
+   ],
+   "credit": "blog.naver.com/haemin0000",
+   "cta": "댓글에 <b style='color:#E8C27A'>'와인'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "송파 와인바, 연말엔 한 잔 더 🍷\n데이트·2차·연말 모임에 딱 좋은 곳만 저장해두세요 🔖\n\n💬 댓글에 '와인' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 오르베 - @orvet_bistro\n📍 백제고분로48길 4-27, 1층\n트리 불빛 아래 작은 와인 비스트로\n\n2. 로만티쿠스 - @romanti_cus\n📍 올림픽로 340, 지하1층\n와인 한 병 1.5만부터, 가성비 와인바\n\n3. 코르크서울 레코드바 - @corkseoul\n📍 백제고분로45길 22, 201호\n붉은 벽과 LP, 레코드 와인바\n\n4. 그린퍼센트 - @greenpercent_\n📍 백제고분로40길 23, 1층\n빨간 리본 창가, 슈바인학센 + 레드 와인\n\n5. 미드나잇145 롯데월드타워점\n📍 올림픽로 300, 롯데월드타워 31층\n145m 야경 와인 뷔페\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파와인바 #잠실와인바 #송리단길와인바 #방이동술집 #연말데이트",
+ "captions_multi": [
+  "송파 와인바, 연말엔 한 잔 더 🍷\n데이트·2차·연말 모임에 딱 좋은 곳만 저장해두세요 🔖\n\n💬 댓글에 '와인' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#송파와인바 #잠실와인바 #송리단길와인바 #방이동술집 #연말데이트",
+  "📍 오르베 @orvet_bistro\n•서울특별시 송파구 백제고분로48길 4-27, 1층\n•화-일 17:00-01:00 (L.O 00:00) · 월요일 휴무 (일요일 유동 운영)\n•예약 가능 · 주차 불가\n\n📍 Orvet\n• Cozy wine bistro · Tue-Sun 5PM-1AM",
+  "📍 로만티쿠스 @romanti_cus\n•서울특별시 송파구 올림픽로 340, 지하1층\n•와인 바틀 15,000~58,000 · 치즈 플레이트 · 파스타\n•사장님이 취향 맞춰 와인 추천\n\n📍 Romanticus\n• Wine bottles from ₩15,000 near Jamsil Stn.",
+  "📍 코르크서울 레코드바 @corkseoul\n•서울특별시 송파구 백제고분로45길 22, 201호\n•월-목 18:00-01:00 / 금·토 16:00-02:00 / 일 16:00-\n•하우스와인 · 샤퀴테리 플래터\n\n📍 Cork Seoul\n• Record & wine bar on Songridan-gil",
+  "📍 그린퍼센트 @greenpercent_\n•서울특별시 송파구 백제고분로40길 23, 1층\n•제주 슈바인학센 39,000 / 토마토절임 & 부라타 22,000\n•와인 바틀 1병 주문 필수 · 남은 와인 포장 가능\n\n📍 Green Percent\n• Wine bistro with festive décor near Seokchon Stn.",
+  "📍 미드나잇145 롯데월드타워점\n•서울특별시 송파구 올림픽로 300, 롯데월드타워 31층\n•지상 145m 와인 뷔페 (와인 + 안주 뷔페)\n•운영 요일·시간이 정해져 있으니 방문 전 확인\n\n📍 Midnight 145\n• Wine buffet with a 145m night view · Lotte World Tower 31F",
+  "오늘 밤 한 잔, 어디서 할까요?\n\n💬 댓글에 '와인' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🍷 즐거운 연말 보내세요!"
+  ],
+  "message": "🍷 송파 와인바 | 지도 & 주차 정보\n\n01 오르베\n🗺 map.naver.com/p/entry/place/1839438130\n🅿️ 주차 불가 → 송파나루역 도보\n\n02 로만티쿠스\n🗺 map.naver.com/p/entry/place/1190949731\n🅿️ 주차 정보 없음 · 잠실역 도보\n\n03 코르크서울 레코드바\n🗺 map.naver.com/p/entry/place/1870191540\n🅿️ 송파유성주차장 (1시간 600원) · 석촌역 공영주차장\n\n04 그린퍼센트\n🗺 map.naver.com/p/entry/place/1049152076\n🅿️ 주차 어려움 (방문 전 전화 확인)\n\n05 미드나잇145 롯데월드타워점\n🗺 map.naver.com/p/entry/place/1477556088\n🅿️ 롯데월드타워 주차장 (유료) · 잠실역 직결\n\n💡 연말 금·토 저녁은 예약하고 가는 게 안전해요. 대중교통 이용 추천!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}

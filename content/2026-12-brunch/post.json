@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-brunch",
+ "issue": "DEC · BRUNCH · 2026",
+ "handle": "@songpa.date",
+ "keyword": "브런치",
+ "keyword_aliases": [
+  "브런치",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "주말 저장각 🍳",
+   "title": "송파 브런치,<br>주말 아침은 여기",
+   "sub": "석촌호수 테라스부터 송리단길 민트 카페까지",
+   "credit": "blog.naver.com/kawaii1"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "르브리에",
+   "en": "LE BRILLER",
+   "insta": "le__briller",
+   "near": "백제고분로43길 8, 1층",
+   "line": "민트색 외관이 사랑스러운 송리단길 브런치",
+   "sub": "타이거새우 비스크 파스타 2.2만 · 에그팟 & 라구 감자튀김 1.7만",
+   "tags": [
+    "#송리단길",
+    "#민트카페"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [
+    [
+     "p1_f1.jpg",
+     "브런치 플레이트"
+    ],
+    [
+     "p1_f2.jpg",
+     "타이거새우 비스크 파스타"
+    ]
+   ],
+   "credit": "blog.naver.com/sunbow_moquns · kawaii1",
+   "pics_top": 560,
+   "pics_size": 260
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "MIP",
+   "en": "MIP LOUNGE",
+   "insta": "miplounge",
+   "near": "석촌호수로 272, 1층",
+   "line": "낮엔 테라스 브런치, 밤엔 라운지 바",
+   "sub": "스테이크 에그베네딕트 2.6만 · 10:00–24:00 (금·토 02시) · 발렛",
+   "tags": [
+    "#테라스",
+    "#석촌호수"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "에그베네딕트 & 리조또"
+    ],
+    [
+     "p2_f2.jpg",
+     "에이드"
+    ]
+   ],
+   "credit": "blog.naver.com/mmcjmm",
+   "pics_top": 560,
+   "pics_size": 260
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "몽가",
+   "en": "MONGA",
+   "insta": "monga_seoul",
+   "near": "송파대로49길 52, 202호",
+   "line": "초록빛 테라스에서 먹는 프렌치 브런치",
+   "sub": "09:30–18:00 · 일요일 휴무 · 건물 주차 할인",
+   "tags": [
+    "#테라스",
+    "#프렌치브런치"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "프렌치 브런치"
+    ],
+    [
+     "p3_f2.jpg",
+     "통창 실내"
+    ]
+   ],
+   "credit": "blog.naver.com/luckysebyeok · debora_world",
+   "pics_top": 110,
+   "pics_size": 260
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "카페드로잉 석촌호수점",
+   "en": "CAFE DRAWING",
+   "insta": "cafe.drawing.official",
+   "near": "석촌호수로 258, 1층",
+   "line": "롯데타워 뷰에 2시간 무료 주차까지",
+   "sub": "오리지널 오믈렛 · 바질 하바티 샌드위치 · 09:30–23:30",
+   "tags": [
+    "#무료주차",
+    "#롯데타워뷰"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [
+    [
+     "p4_f1.jpg",
+     "오리지널 오믈렛"
+    ],
+    [
+     "p4_f2.jpg",
+     "루꼴라 플랫브레드"
+    ]
+   ],
+   "credit": "blog.naver.com/rlaguseod · mimeur75",
+   "pics_top": 560,
+   "pics_size": 260
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "슬로우어스",
+   "en": "SLOWUS",
+   "insta": "slowus_seoul",
+   "near": "석촌호수로 230, 1층",
+   "line": "초록 벽 아래 느긋한 브런치, 거북이가 사는 카페",
+   "sub": "슬로우 브런치 2.4만 · 에그베네딕트 2.1만 · 네이버 예약",
+   "tags": [
+    "#석촌호수",
+    "#거북이카페"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "슬로우 브런치"
+    ],
+    [
+     "p5_f2.jpg",
+     "카페 거북이"
+    ]
+   ],
+   "credit": "blog.naver.com/ddatchacat · lemon_notes",
+   "pics_top": 110,
+   "pics_size": 260
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "이번 주말 브런치,<br>어디서 먹을까요?",
+   "list": [
+    [
+     "르브리에",
+     "백제고분로43길 8"
+    ],
+    [
+     "MIP",
+     "석촌호수로 272"
+    ],
+    [
+     "몽가",
+     "송파대로49길 52"
+    ],
+    [
+     "카페드로잉",
+     "석촌호수로 258"
+    ],
+    [
+     "슬로우어스",
+     "석촌호수로 230"
+    ]
+   ],
+   "credit": "blog.naver.com/tjsk002",
+   "cta": "댓글에 <b style='color:#E8C27A'>'브런치'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "송파 주말 브런치, 어디로 갈까? 🍳☕\n석촌호수 테라스부터 송리단길 감성 카페까지 저장해두세요 🔖\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 르브리에 - @le__briller\n📍 백제고분로43길 8, 1층\n민트색 외관 송리단길 브런치, 비스크 파스타 추천\n\n2. MIP - @miplounge\n📍 석촌호수로 272, 1층\n석촌호수 테라스 브런치, 밤엔 라운지 바\n\n3. 몽가 - @monga_seoul\n📍 송파대로49길 52, 202호\n초록 테라스 프렌치 브런치, 주차 가능\n\n4. 카페드로잉 석촌호수점 - @cafe.drawing.official\n📍 석촌호수로 258, 1층\n롯데타워 뷰, 2시간 무료 주차\n\n5. 슬로우어스 - @slowus_seoul\n📍 석촌호수로 230, 1층\n초록 벽 브런치 카페, 거북이가 반겨줘요\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파브런치 #잠실브런치 #송리단길브런치 #석촌호수카페 #주말브런치",
+ "captions_multi": [
+  "송파 주말 브런치, 어디로 갈까? 🍳☕\n석촌호수 테라스부터 송리단길 감성 카페까지 저장해두세요 🔖\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#송파브런치 #잠실브런치 #송리단길브런치 #석촌호수카페 #주말브런치",
+  "📍 르브리에 @le__briller\n•서울특별시 송파구 백제고분로43길 8, 1층\n•타이거새우 비스크 파스타 22,000 / 에그팟 & 라구 감자튀김 17,000\n•주말 점심 웨이팅 있음 · 송파나루역 1번 출구 300m\n\n📍 Le Briller\n• Mint-colored brunch café on Songridan-gil",
+  "📍 MIP @miplounge\n•서울특별시 송파구 석촌호수로 272, 1층\n•스테이크 에그베네딕트 26,000 / 시금치 우삼겹 리조또 24,000\n•10:00-24:00 (금·토 ~02:00) · 오후 6시 이후 라운지바\n•주차·발렛 가능\n\n📍 Mip Lounge\n• Terrace brunch by day, lounge bar by night",
+  "📍 몽가 @monga_seoul\n•서울특별시 송파구 송파대로49길 52, 202호\n•프렌치 브런치 메뉴 3종 · 초록빛 테라스\n•09:30-18:00 (L.O 17:20) · 일요일 휴무\n•건물 주차 (할인 등록 시 1시간 1,000원, 최대 2시간)\n\n📍 Monga\n• French brunch with a green terrace · Closed Sundays",
+  "📍 카페드로잉 석촌호수점 @cafe.drawing.official\n•서울특별시 송파구 석촌호수로 258, 1층\n•오리지널 오믈렛 · 바질 하바티 샌드위치 · 루꼴라 플랫브레드\n•매일 09:30-23:30 (L.O 23:00)\n•2시간 무료 주차\n\n📍 Cafe Drawing\n• Lotte Tower view brunch · 2 hrs free parking",
+  "📍 슬로우어스 @slowus_seoul\n•서울특별시 송파구 석촌호수로 230, 1층\n•슬로우 브런치 24,000 / 베이컨 에그베네딕트 21,000 (10:00-17:00)\n•올데이 메뉴 ~21:30 · 네이버 예약 가능\n\n📍 Slowus\n• Slow brunch café by Seokchon Lake",
+  "이번 주말 브런치, 어디서 먹을까요?\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🍳 맛있는 주말 보내세요!"
+  ],
+  "message": "🍳 송파 브런치 | 지도 & 주차 정보\n\n01 르브리에\n🗺 map.naver.com/p/entry/place/1220610665\n🅿️ 매장 주차 어려움 → 송파여성문화회관 주차장\n\n02 MIP\n🗺 map.naver.com/p/entry/place/1883778270\n🅿️ 주차·발렛 가능\n\n03 몽가\n🗺 map.naver.com/p/entry/place/1077450120\n🅿️ 건물 주차 (할인 등록 시 1시간 1,000원)\n\n04 카페드로잉 석촌호수점\n🗺 map.naver.com/p/entry/place/1824352254\n🅿️ 2시간 무료 주차\n\n05 슬로우어스\n🗺 map.naver.com/p/entry/place/1151172532\n🅿️ 건물 지하 주차장 (협소) · 석촌호수 공영주차장\n\n💡 주말 11시~1시는 웨이팅이 길어요. 오픈 시간에 맞춰 가는 걸 추천해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}
