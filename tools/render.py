@@ -137,6 +137,53 @@ def notice(d, p):
 """
 
 
+
+# ───────── 잔잔한(calm) 스타일: 사진 위주, 작은 글씨, 차분한 색감 ─────────
+FILM = "filter:saturate(.78) contrast(.94) brightness(1.03) sepia(.06)"
+
+
+def calm_cover(d, p):
+    return f"""
+<div class="ph" style="background-image:url({p['img']}/{d['img']});background-position:{d.get('bg_pos','center')};{FILM}"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)"></div>
+<div style="position:absolute;left:64px;right:64px;bottom:84px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)">
+  <div style="font-size:30px;font-weight:500;letter-spacing:-.02em;line-height:1.5">{d['title']}</div>
+</div>
+<div style="position:absolute;right:40px;bottom:36px;font-size:15px;opacity:.7;color:#fff">{d['credit']}</div>
+"""
+
+
+def calm_place(d, p):
+    return f"""
+<div class="ph" style="background-image:url({p['img']}/{d['bg']});background-position:{d.get('bg_pos','center')};{FILM}"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(0,0,0,.42) 100%)"></div>
+<div style="position:absolute;left:64px;right:64px;bottom:76px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)">
+  <div style="font-size:30px;font-weight:500;letter-spacing:-.02em">{d['name']}</div>
+  <div style="font-size:21px;font-weight:400;opacity:.92;margin-top:10px;letter-spacing:-.01em;line-height:1.6">{d['line']}<br>{d['near']}</div>
+</div>
+<div style="position:absolute;right:40px;top:36px;font-size:15px;opacity:.7;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.4)">{d['credit']}</div>
+"""
+
+
+def calm_outro(d, p):
+    rows = "".join(
+        f'<div style="display:flex;padding:20px 0;border-bottom:1px solid rgba(60,50,40,.14)">'
+        f'<span style="width:64px;opacity:.45">{i+1:02d}</span><span style="flex:1">{n}</span><span style="opacity:.55">{a}</span></div>'
+        for i, (n, a) in enumerate(d["list"]))
+    kw = p.get('keyword', '')
+    return f"""
+<div style="position:absolute;inset:0;background:#F2EEE7"></div>
+<div style="position:absolute;left:96px;right:96px;top:200px;color:#3b342d">
+  <div style="font-size:34px;font-weight:500;letter-spacing:-.02em;line-height:1.5">{d['title']}</div>
+  <div style="margin-top:72px;font-size:23px;font-weight:400;letter-spacing:-.01em">{rows}</div>
+  <div style="margin-top:80px;font-size:21px;line-height:1.8;opacity:.75">댓글에 '{kw}' 남겨주시면<br>지도와 주차 정보를 보내드려요</div>
+  <div style="margin-top:28px;font-size:19px;letter-spacing:.06em;opacity:.55">{p['handle']}</div>
+</div>
+"""
+
+
+CALM = {"cover": calm_cover, "place": calm_place, "outro": calm_outro, "notice": calm_place}
+
 KIND = {"cover": cover, "place": place, "outro": outro, "notice": notice}
 
 
@@ -149,7 +196,7 @@ def main(post_dir):
     css = font_css() + BASE_CSS
     n = len(p["slides"])
     for i, s in enumerate(p["slides"], 1):
-        html = f"<html><head><meta charset='utf-8'><style>{css}</style></head><body>{KIND[s['kind']](s, p)}</body></html>"
+        html = f"<html><head><meta charset='utf-8'><style>{css}</style></head><body>{(CALM if p.get('style')=='calm' else KIND)[s['kind']](s, p)}</body></html>"
         (out / f"slide{i:02d}.html").write_text(html, encoding="utf-8")
     subprocess.run(["node", str(ROOT / "tools" / "shot.js"), str(out), str(n)], check=True)
     # 인스타그램 API는 JPEG만 받음
