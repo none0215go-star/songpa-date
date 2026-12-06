@@ -69,7 +69,7 @@ def place(d, p):
         for (img, lbl), x, t in zip(pics, xs, tops))
     tags = "".join(f'<span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:5px 14px;margin-right:8px">{t}</span>' for t in d.get("tags", []))
     return f"""
-<div class="ph" style="background-image:url({p['img']}/{d['bg']});background-position:{d.get('bg_pos','center')};filter:saturate(.8) brightness(.82) contrast(1.05)"></div>
+<div class="ph" style="background-image:url({p['img']}/{d['bg']});background-position:{d.get('bg_pos','center')};{MIXF if p.get('style')=='mix' else 'filter:saturate(.8) brightness(.82) contrast(1.05)'}"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.72) 100%)"></div>
 {cards}
 <div style="position:absolute;left:72px;right:72px;bottom:120px;text-shadow:0 2px 10px rgba(0,0,0,.45)">
@@ -94,7 +94,7 @@ def outro(d, p):
         for i, (n, a) in enumerate(d["list"]))
     cta = d.get("cta") or f"댓글에 <b style='color:#E8C27A'>'{p['keyword']}'</b> 남기면<br>{len(d['list'])}곳 지도 + 주차 정보를 DM으로 보내드려요 📩"
     return f"""
-<div class="ph" style="background-image:url({p['img']}/{d['img']})"></div>
+<div class="ph" style="background-image:url({p['img']}/{d['img']});{MIXF if p.get('style')=='mix' else ''}"></div>
 <div style="position:absolute;inset:0;background:rgba(24,19,15,.72)"></div>
 <div style="position:absolute;left:72px;right:72px;top:150px">
   <div class="serif" style="font-weight:700;font-size:72px;line-height:1.25">{d['title']}</div>
@@ -137,6 +137,8 @@ def notice(d, p):
 """
 
 
+
+MIXF = "filter:saturate(.7) contrast(.93) brightness(.9) sepia(.08)"
 
 # ───────── 잔잔한(calm) 스타일: 사진 위주, 작은 글씨, 차분한 색감 ─────────
 FILM = "filter:saturate(.78) contrast(.94) brightness(1.03) sepia(.06)"
@@ -196,7 +198,7 @@ def main(post_dir):
     css = font_css() + BASE_CSS
     n = len(p["slides"])
     for i, s in enumerate(p["slides"], 1):
-        html = f"<html><head><meta charset='utf-8'><style>{css}</style></head><body>{(CALM if p.get('style')=='calm' else KIND)[s['kind']](s, p)}</body></html>"
+        html = f"<html><head><meta charset='utf-8'><style>{css}</style></head><body>{(CALM if p.get('style')=='calm' or (p.get('style')=='mix' and s['kind']=='cover') else KIND)[s['kind']](s, p)}</body></html>"
         (out / f"slide{i:02d}.html").write_text(html, encoding="utf-8")
     subprocess.run(["node", str(ROOT / "tools" / "shot.js"), str(out), str(n)], check=True)
     # 인스타그램 API는 JPEG만 받음

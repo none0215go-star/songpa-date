@@ -1,5 +1,6 @@
 {
  "id": "2026-12-brunch",
+ "style": "bold",
  "issue": "DEC · BRUNCH · 2026",
  "handle": "@songpa.date",
  "keyword": "브런치",
@@ -105,30 +106,30 @@
   {
    "kind": "place",
    "no": 4,
-   "name": "카페드로잉 석촌호수점",
-   "en": "CAFE DRAWING",
-   "insta": "cafe.drawing.official",
-   "near": "석촌호수로 258, 1층",
-   "line": "롯데타워 뷰에 2시간 무료 주차까지",
-   "sub": "오리지널 오믈렛 · 바질 하바티 샌드위치 · 09:30–23:30",
+   "name": "위커파크 웨스트",
+   "en": "WICKER PARK WEST",
+   "insta": "wickerpark_seoul",
+   "near": "석촌호수로 230, 101호",
+   "line": "강아지와 함께 가는 샌드위치 브런치 카페",
+   "sub": "애견 동반 가능 · 넓은 매장 · 석촌호수 서호 앞",
    "tags": [
-    "#무료주차",
-    "#롯데타워뷰"
+    "#애견동반",
+    "#샌드위치"
    ],
    "bg": "p4_bg.jpg",
    "pics": [
     [
      "p4_f1.jpg",
-     "오리지널 오믈렛"
+     "샌드위치"
     ],
     [
      "p4_f2.jpg",
-     "루꼴라 플랫브레드"
+     "함께 온 강아지"
     ]
    ],
-   "credit": "blog.naver.com/rlaguseod · mimeur75",
+   "credit": "blog.naver.com/hans-tory · holly163",
    "pics_top": 560,
-   "pics_size": 260
+   "pics_size": 250
   },
   {
    "kind": "place",
@@ -176,8 +177,8 @@
      "송파대로49길 52"
     ],
     [
-     "카페드로잉",
-     "석촌호수로 258"
+     "위커파크 웨스트",
+     "석촌호수로 230"
     ],
     [
      "슬로우어스",
@@ -188,13 +189,13 @@
    "cta": "댓글에 <b style='color:#E8C27A'>'브런치'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
   }
  ],
- "caption": "송파 주말 브런치, 어디로 갈까? 🍳☕\n석촌호수 테라스부터 송리단길 감성 카페까지 저장해두세요 🔖\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 르브리에 - @le__briller\n📍 백제고분로43길 8, 1층\n민트색 외관 송리단길 브런치, 비스크 파스타 추천\n\n2. MIP - @miplounge\n📍 석촌호수로 272, 1층\n석촌호수 테라스 브런치, 밤엔 라운지 바\n\n3. 몽가 - @monga_seoul\n📍 송파대로49길 52, 202호\n초록 테라스 프렌치 브런치, 주차 가능\n\n4. 카페드로잉 석촌호수점 - @cafe.drawing.official\n📍 석촌호수로 258, 1층\n롯데타워 뷰, 2시간 무료 주차\n\n5. 슬로우어스 - @slowus_seoul\n📍 석촌호수로 230, 1층\n초록 벽 브런치 카페, 거북이가 반겨줘요\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파브런치 #잠실브런치 #송리단길브런치 #석촌호수카페 #주말브런치",
+ "caption": "송파 주말 브런치, 어디로 갈까? 🍳☕\n석촌호수 테라스부터 애견 동반 카페까지 저장해두세요 🔖\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 르브리에 - @le__briller\n📍 백제고분로43길 8, 1층\n민트색 외관 송리단길 브런치, 비스크 파스타 추천\n\n2. MIP - @miplounge\n📍 석촌호수로 272, 1층\n석촌호수 테라스 브런치, 밤엔 라운지 바\n\n3. 몽가 - @monga_seoul\n📍 송파대로49길 52, 202호\n초록 테라스 프렌치 브런치, 주차 가능\n\n4. 위커파크 웨스트 - @wickerpark_seoul\n📍 석촌호수로 230, 101호\n강아지와 함께 가는 샌드위치 카페\n\n5. 슬로우어스 - @slowus_seoul\n📍 석촌호수로 230, 1층\n초록 벽 브런치 카페, 거북이가 반겨줘요\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파브런치 #잠실브런치 #송리단길브런치 #석촌호수카페 #주말브런치",
  "captions_multi": [
-  "송파 주말 브런치, 어디로 갈까? 🍳☕\n석촌호수 테라스부터 송리단길 감성 카페까지 저장해두세요 🔖\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#송파브런치 #잠실브런치 #송리단길브런치 #석촌호수카페 #주말브런치",
+  "송파 주말 브런치, 어디로 갈까? 🍳☕\n석촌호수 테라스부터 애견 동반 카페까지 저장해두세요 🔖\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#송파브런치 #잠실브런치 #송리단길브런치 #석촌호수카페 #주말브런치",
   "📍 르브리에 @le__briller\n•서울특별시 송파구 백제고분로43길 8, 1층\n•타이거새우 비스크 파스타 22,000 / 에그팟 & 라구 감자튀김 17,000\n•주말 점심 웨이팅 있음 · 송파나루역 1번 출구 300m\n\n📍 Le Briller\n• Mint-colored brunch café on Songridan-gil",
   "📍 MIP @miplounge\n•서울특별시 송파구 석촌호수로 272, 1층\n•스테이크 에그베네딕트 26,000 / 시금치 우삼겹 리조또 24,000\n•10:00-24:00 (금·토 ~02:00) · 오후 6시 이후 라운지바\n•주차·발렛 가능\n\n📍 Mip Lounge\n• Terrace brunch by day, lounge bar by night",
   "📍 몽가 @monga_seoul\n•서울특별시 송파구 송파대로49길 52, 202호\n•프렌치 브런치 메뉴 3종 · 초록빛 테라스\n•09:30-18:00 (L.O 17:20) · 일요일 휴무\n•건물 주차 (할인 등록 시 1시간 1,000원, 최대 2시간)\n\n📍 Monga\n• French brunch with a green terrace · Closed Sundays",
-  "📍 카페드로잉 석촌호수점 @cafe.drawing.official\n•서울특별시 송파구 석촌호수로 258, 1층\n•오리지널 오믈렛 · 바질 하바티 샌드위치 · 루꼴라 플랫브레드\n•매일 09:30-23:30 (L.O 23:00)\n•2시간 무료 주차\n\n📍 Cafe Drawing\n• Lotte Tower view brunch · 2 hrs free parking",
+  "📍 위커파크 웨스트 @wickerpark_seoul\n•서울특별시 송파구 석촌호수로 230, 101호\n•샌드위치 · 파스타 · 샐러드\n•애견 동반 가능 · 넓은 매장\n•영업시간은 요일별로 달라요 (방문 전 확인)\n\n📍 Wicker Park West\n• Dog-friendly sandwich brunch café by Seokchon Lake",
   "📍 슬로우어스 @slowus_seoul\n•서울특별시 송파구 석촌호수로 230, 1층\n•슬로우 브런치 24,000 / 베이컨 에그베네딕트 21,000 (10:00-17:00)\n•올데이 메뉴 ~21:30 · 네이버 예약 가능\n\n📍 Slowus\n• Slow brunch café by Seokchon Lake",
   "이번 주말 브런치, 어디서 먹을까요?\n\n💬 댓글에 '브런치' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
  ],
@@ -204,6 +205,6 @@
    "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
    "DM 확인해 주세요 🍳 맛있는 주말 보내세요!"
   ],
-  "message": "🍳 송파 브런치 | 지도 & 주차 정보\n\n01 르브리에\n🗺 map.naver.com/p/entry/place/1220610665\n🅿️ 매장 주차 어려움 → 송파여성문화회관 주차장\n\n02 MIP\n🗺 map.naver.com/p/entry/place/1883778270\n🅿️ 주차·발렛 가능\n\n03 몽가\n🗺 map.naver.com/p/entry/place/1077450120\n🅿️ 건물 주차 (할인 등록 시 1시간 1,000원)\n\n04 카페드로잉 석촌호수점\n🗺 map.naver.com/p/entry/place/1824352254\n🅿️ 2시간 무료 주차\n\n05 슬로우어스\n🗺 map.naver.com/p/entry/place/1151172532\n🅿️ 건물 지하 주차장 (협소) · 석촌호수 공영주차장\n\n💡 주말 11시~1시는 웨이팅이 길어요. 오픈 시간에 맞춰 가는 걸 추천해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+  "message": "🍳 송파 브런치 | 지도 & 주차 정보\n\n01 르브리에\n🗺 map.naver.com/p/entry/place/1220610665\n🅿️ 매장 주차 어려움 → 송파여성문화회관 주차장\n\n02 MIP\n🗺 map.naver.com/p/entry/place/1883778270\n🅿️ 주차·발렛 가능\n\n03 몽가\n🗺 map.naver.com/p/entry/place/1077450120\n🅿️ 건물 주차 (할인 등록 시 1시간 1,000원)\n\n04 위커파크 웨스트\n🗺 map.naver.com/p/entry/place/1817449209\n🅿️ 주차 어려움 → 석촌호수 공영주차장\n\n05 슬로우어스\n🗺 map.naver.com/p/entry/place/1151172532\n🅿️ 건물 지하 주차장 (협소) · 석촌호수 공영주차장\n\n💡 주말 11시~1시는 웨이팅이 길어요. 오픈 시간에 맞춰 가는 걸 추천해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
  }
 }
