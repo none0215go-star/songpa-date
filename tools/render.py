@@ -146,10 +146,10 @@ def calm_cover(d, p):
     return f"""
 <div class="ph" style="background-image:url({p['img']}/{d['img']});background-position:{d.get('bg_pos','center')};{FILM}"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)"></div>
-<div style="position:absolute;left:64px;right:64px;bottom:84px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)">
-  <div style="font-size:30px;font-weight:500;letter-spacing:-.02em;line-height:1.5">{d['title']}</div>
+<div style="position:absolute;left:64px;right:64px;bottom:96px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)">
+  <div style="font-size:56px;font-weight:600;letter-spacing:-.03em;line-height:1.35">{d['title']}</div>
 </div>
-<div style="position:absolute;right:40px;bottom:36px;font-size:15px;opacity:.7;color:#fff">{d['credit']}</div>
+<div style="position:absolute;right:40px;bottom:36px;font-size:17px;opacity:.75;color:#fff">{d['credit']}</div>
 """
 
 
@@ -158,26 +158,26 @@ def calm_place(d, p):
 <div class="ph" style="background-image:url({p['img']}/{d['bg']});background-position:{d.get('bg_pos','center')};{FILM}"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(0,0,0,.42) 100%)"></div>
 <div style="position:absolute;left:64px;right:64px;bottom:76px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)">
-  <div style="font-size:30px;font-weight:500;letter-spacing:-.02em">{d['name']}</div>
-  <div style="font-size:21px;font-weight:400;opacity:.92;margin-top:10px;letter-spacing:-.01em;line-height:1.6">{d['line']}<br>{d['near']}</div>
+  <div style="font-size:48px;font-weight:600;letter-spacing:-.03em">{d['name']}</div>
+  <div style="font-size:28px;font-weight:400;opacity:.95;margin-top:14px;letter-spacing:-.015em;line-height:1.55">{d['line']}<br>{d['near']}</div>
 </div>
-<div style="position:absolute;right:40px;top:36px;font-size:15px;opacity:.7;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.4)">{d['credit']}</div>
+<div style="position:absolute;right:40px;top:36px;font-size:17px;opacity:.75;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.4)">{d['credit']}</div>
 """
 
 
 def calm_outro(d, p):
     rows = "".join(
-        f'<div style="display:flex;padding:20px 0;border-bottom:1px solid rgba(60,50,40,.14)">'
+        f'<div style="display:flex;padding:24px 0;border-bottom:1px solid rgba(60,50,40,.14)">'
         f'<span style="width:64px;opacity:.45">{i+1:02d}</span><span style="flex:1">{n}</span><span style="opacity:.55">{a}</span></div>'
         for i, (n, a) in enumerate(d["list"]))
     kw = p.get('keyword', '')
     return f"""
 <div style="position:absolute;inset:0;background:#F2EEE7"></div>
-<div style="position:absolute;left:96px;right:96px;top:200px;color:#3b342d">
-  <div style="font-size:34px;font-weight:500;letter-spacing:-.02em;line-height:1.5">{d['title']}</div>
-  <div style="margin-top:72px;font-size:23px;font-weight:400;letter-spacing:-.01em">{rows}</div>
-  <div style="margin-top:80px;font-size:21px;line-height:1.8;opacity:.75">댓글에 '{kw}' 남겨주시면<br>지도와 주차 정보를 보내드려요</div>
-  <div style="margin-top:28px;font-size:19px;letter-spacing:.06em;opacity:.55">{p['handle']}</div>
+<div style="position:absolute;left:88px;right:88px;top:150px;color:#3b342d">
+  <div style="font-size:52px;font-weight:600;letter-spacing:-.03em;line-height:1.35">{d['title']}</div>
+  <div style="margin-top:72px;font-size:30px;font-weight:400;letter-spacing:-.015em">{rows}</div>
+  <div style="margin-top:80px;font-size:28px;line-height:1.7;opacity:.75">댓글에 '{kw}' 남겨주시면<br>지도와 주차 정보를 보내드려요</div>
+  <div style="margin-top:28px;font-size:24px;letter-spacing:.05em;opacity:.55">{p['handle']}</div>
 </div>
 """
 
