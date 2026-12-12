@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-view",
+ "style": "mix",
+ "issue": "DEC · LAKE VIEW CAFE · 2026",
+ "handle": "@songpa.date",
+ "keyword": "뷰",
+ "keyword_aliases": [
+  "뷰",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "석촌호수 저장 🌊",
+   "title": "창밖이 석촌호수,<br>뷰 맛집 카페",
+   "sub": "호수 보며 커피 한 잔 하기 좋은 곳",
+   "credit": "blog.naver.com/queeny_rella"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "호수미 1호점",
+   "en": "HOSUMI",
+   "insta": "",
+   "near": "송파나루길 256",
+   "line": "통창 너머로 석촌호수 서호가 한가득",
+   "sub": "매일 09:00–24:00 · 2·3층 무료 전시 · 잠실역 도보 5분",
+   "tags": [
+    "#통창뷰",
+    "#서호"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/jack9978"
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "JBOUT COFFEE",
+   "en": "JBOUT",
+   "insta": "jbout_coffee",
+   "near": "송파나루길 206, 2층",
+   "line": "나무 사이로 호수가 보이는 테라스 카페",
+   "sub": "석촌호수 가든라떼 · 케이크 9,800 · 1층은 다이닝",
+   "tags": [
+    "#테라스",
+    "#석촌호수"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "호수 앞 테라스"
+    ],
+    [
+     "p2_f2.jpg",
+     "크루아상 & 빵"
+    ]
+   ],
+   "credit": "blog.naver.com/queeny_rella · sosolife_645 · qizi1234",
+   "pics_top": 600
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "소피텔 레스파스",
+   "en": "L'ESPACE",
+   "insta": "sofitelseoul",
+   "near": "잠실로 209, 소피텔 앰배서더 서울",
+   "line": "호텔 라운지에서 조용히 보는 호수와 롯데타워",
+   "sub": "커피 약 16,000 · 애프터눈 티 · 호텔 주차 지원",
+   "tags": [
+    "#호텔라운지",
+    "#애프터눈티"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "애프터눈 티"
+    ],
+    [
+     "p3_f2.jpg",
+     "호수 뷰 테라스"
+    ]
+   ],
+   "credit": "blog.naver.com/lala_moment · jdj5765"
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "위커파크 이스트",
+   "en": "WICKER PARK EAST",
+   "insta": "wickerpark_seoul",
+   "near": "석촌호수로 298, 잠실대우레이크월드",
+   "line": "초록 덩굴 사이, 재즈가 흐르는 호수 끝 카페",
+   "sub": "매일 10:00–22:00 · 반려견 동반 · 밀크티",
+   "tags": [
+    "#재즈",
+    "#애견동반"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/bye_park"
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "마이서울바이츠",
+   "en": "MY SEOUL BITES",
+   "insta": "my_seoul_bites",
+   "near": "석촌호수로 258, 아르누보팰리스 1층",
+   "line": "롯데타워가 보이는 호숫가 테라스",
+   "sub": "10:30–23:00 · 산딸기 라떼 7,700 · 지하주차 2시간 무료",
+   "tags": [
+    "#타워뷰",
+    "#테라스"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/dlguswl630"
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "오늘은 어느 창가에<br>앉아볼까요?",
+   "list": [
+    [
+     "호수미",
+     "송파나루길 256"
+    ],
+    [
+     "제이바웃",
+     "송파나루길 206"
+    ],
+    [
+     "소피텔 레스파스",
+     "잠실로 209"
+    ],
+    [
+     "위커파크 이스트",
+     "석촌호수로 298"
+    ],
+    [
+     "마이서울바이츠",
+     "석촌호수로 258"
+    ]
+   ],
+   "credit": "blog.naver.com/cyr05",
+   "cta": "댓글에 <b style='color:#E8C27A'>'뷰'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "창밖이 석촌호수, 뷰 맛집 카페 🌊\n산책하다 들르기 좋은 호수 앞 카페만 모았어요 🔖\n\n💬 댓글에 '뷰' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 호수미 1호점\n📍 송파나루길 256\n통창 너머 석촌호수 서호, 무료 전시까지\n\n2. JBOUT COFFEE - @jbout_coffee\n📍 송파나루길 206, 2층\n나무 사이로 호수 보이는 테라스\n\n3. 소피텔 레스파스 - @sofitelseoul\n📍 잠실로 209, 소피텔 앰배서더 서울\n호텔 라운지에서 보는 호수와 타워\n\n4. 위커파크 이스트 - @wickerpark_seoul\n📍 석촌호수로 298, 잠실대우레이크월드\n덩굴 사이 재즈 흐르는 호수 끝 카페\n\n5. 마이서울바이츠 - @my_seoul_bites\n📍 석촌호수로 258, 아르누보팰리스 1층\n롯데타워 보이는 호숫가 테라스\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#석촌호수카페 #잠실카페 #석촌호수뷰 #잠실데이트 #송파카페",
+ "captions_multi": [
+  "창밖이 석촌호수, 뷰 맛집 카페 🌊\n산책하다 들르기 좋은 호수 앞 카페만 모았어요 🔖\n\n💬 댓글에 '뷰' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#석촌호수카페 #잠실카페 #석촌호수뷰 #잠실데이트 #송파카페",
+  "📍 호수미 1호점\n•서울특별시 송파구 송파나루길 256\n•매일 09:00-24:00 · 연유라떼 7,500\n•1층 카페, 2·3층 무료 전시 공간\n\n📍 Hosumi\n• Lake-view café with free gallery · Daily 9AM-12AM",
+  "📍 JBOUT COFFEE @jbout_coffee\n•서울특별시 송파구 송파나루길 206, 2층\n•매일 10:00-22:30 (L.O 22:20)\n•시그니처 석촌호수 가든라떼 · 케이크 9,800\n\n📍 Jbout\n• Terrace café right on Seokchon Lake",
+  "📍 소피텔 레스파스 @sofitelseoul\n•서울특별시 송파구 잠실로 209, 소피텔 앰배서더 서울\n•커피 약 16,000 · 애프터눈 티 세트\n•조용히 대화하기 좋은 호텔 라운지\n\n📍 L'Espace\n• Hotel lounge with lake & tower view · Sofitel Ambassador",
+  "📍 위커파크 이스트 @wickerpark_seoul\n•서울특별시 송파구 석촌호수로 298, 잠실대우레이크월드\n•매일 10:00-22:00 (L.O 21:30)\n•재즈 음악 · 밀크티 · 반려견 동반 가능\n\n📍 Wicker Park East\n• Jazz & greenery café at the east end of the lake",
+  "📍 마이서울바이츠 @my_seoul_bites\n•서울특별시 송파구 석촌호수로 258, 아르누보팰리스 1층\n•매일 10:30-23:00 (L.O 22:30)\n•산딸기 톡톡 라떼 7,700 · 티라미슈 쇼콜라 9,000\n\n📍 My Seoul Bites\n• Lakeside terrace with Lotte Tower view",
+  "오늘은 어느 창가에 앉아볼까요?\n\n💬 댓글에 '뷰' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🌊 좋은 산책 되세요!"
+  ],
+  "message": "🌊 석촌호수 뷰 카페 | 지도 & 주차 정보\n\n01 호수미 1호점\n🗺 map.naver.com/p/entry/place/1849413715\n🅿️ 서호1 공영주차장 (협소) → 대중교통 추천\n\n02 JBOUT COFFEE\n🗺 map.naver.com/p/entry/place/1417628593\n🅿️ 인근 공영주차장 이용 (방문 전 확인)\n\n03 소피텔 레스파스\n🗺 map.naver.com/p/entry/place/1523657441\n🅿️ 호텔 지하주차장 (이용 시 3시간 지원)\n\n04 위커파크 이스트\n🗺 map.naver.com/p/entry/place/153281472\n🅿️ 주차 정보 없음 · 석촌호수 동호 도보\n\n05 마이서울바이츠\n🗺 map.naver.com/p/entry/place/1840164866\n🅿️ 건물 지하주차장 2시간 무료\n\n💡 창가·테라스 자리는 주말 오후에 금방 차요. 평일 오전이나 해 질 무렵을 노려보세요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}

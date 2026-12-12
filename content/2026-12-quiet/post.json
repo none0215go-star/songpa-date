@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-quiet",
+ "style": "mix",
+ "issue": "DEC · QUIET CAFE · 2026",
+ "handle": "@songpa.date",
+ "keyword": "조용",
+ "keyword_aliases": [
+  "조용",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "혼자 가기 좋은 곳 📚",
+   "title": "혼자 있고 싶은 날,<br>송파 조용한 카페",
+   "sub": "책 읽고 작업하기 좋은 공간",
+   "credit": "blog.naver.com/yenini_zip"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "사색서랍",
+   "en": "THINKING CABINET",
+   "insta": "thinking.cabinet",
+   "near": "송파대로46길 12-1, 4층",
+   "line": "100% 예약제, 나만의 서재 같은 무인 북카페",
+   "sub": "매일 10:00–22:00 · 3시간 15,000 · 예약 필수",
+   "tags": [
+    "#북카페",
+    "#예약제"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/slpjenny"
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "나루터",
+   "en": "NARUTEO",
+   "insta": "naruteoo",
+   "near": "백제고분로41길 19-1, 2층",
+   "line": "긴 테이블에 노트북 펴기 좋은 커피 & 술",
+   "sub": "매일 12:00–24:00 · 아메리카노 4,800 · 무료 와이파이",
+   "tags": [
+    "#카공",
+    "#늦게까지"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "시그니처 디저트"
+    ],
+    [
+     "p2_f2.jpg",
+     "커피 & 브라우니"
+    ]
+   ],
+   "credit": "blog.naver.com/dawnisrising · outstand_design · mark_life"
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "서울책보고",
+   "en": "SEOUL BOOK BOGO",
+   "insta": "bookbogo_seoul",
+   "near": "오금로 1",
+   "line": "아치형 서가 터널을 걷는 헌책방",
+   "sub": "화–목 10:00–19:00 · 금·토 –20:00 · 월 휴무",
+   "tags": [
+    "#헌책방",
+    "#잠실나루역"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/suyeullyu"
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "땡스투홀리데이",
+   "en": "THANKS TO HOLIDAY",
+   "insta": "thankstoholiday_official",
+   "near": "백제고분로46길 26-1, 1층",
+   "line": "빈티지 가구 사이 프렌치토스트 한 접시",
+   "sub": "화–금 10:00–22:00 · 주말 –21:00 · 월 휴무",
+   "tags": [
+    "#프렌치토스트",
+    "#반려동물"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/hazel__7"
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "마주이",
+   "en": "MAJUI",
+   "insta": "cafemajui",
+   "near": "삼전로9길 4, 1층",
+   "line": "소품 하나하나 미감 좋은 삼전동 빈티지 카페",
+   "sub": "핸드드립 · 레몬 티라미수 · 반려견 동반",
+   "tags": [
+    "#빈티지",
+    "#삼전역"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "케이크 & 커피"
+    ],
+    [
+     "p5_f2.jpg",
+     "과일 바구니"
+    ]
+   ],
+   "credit": "blog.naver.com/happyzip_77 · took_tak_e · ah_fks"
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "오늘은 어디서<br>쉬어갈까요?",
+   "list": [
+    [
+     "사색서랍",
+     "송파대로46길 12-1"
+    ],
+    [
+     "나루터",
+     "백제고분로41길 19-1"
+    ],
+    [
+     "서울책보고",
+     "오금로 1"
+    ],
+    [
+     "땡스투홀리데이",
+     "백제고분로46길 26-1"
+    ],
+    [
+     "마주이",
+     "삼전로9길 4"
+    ]
+   ],
+   "credit": "blog.naver.com/platonicloveu",
+   "cta": "댓글에 <b style='color:#E8C27A'>'조용'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "혼자 있고 싶은 날, 송파 조용한 카페 📚\n책 읽고 작업하기 좋은 공간만 모았어요 🔖\n\n💬 댓글에 '조용' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 사색서랍 - @thinking.cabinet\n📍 송파대로46길 12-1, 4층\n100% 예약제 무인 북카페\n\n2. 나루터 - @naruteoo\n📍 백제고분로41길 19-1, 2층\n긴 테이블, 늦게까지 여는 카페\n\n3. 서울책보고 - @bookbogo_seoul\n📍 오금로 1\n아치형 서가 터널 헌책방\n\n4. 땡스투홀리데이 - @thankstoholiday_official\n📍 백제고분로46길 26-1, 1층\n빈티지 감성 프렌치토스트 카페\n\n5. 마주이 - @cafemajui\n📍 삼전로9길 4, 1층\n미감 좋은 삼전동 빈티지 카페\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#송파카페 #잠실북카페 #송리단길카페 #카공카페 #혼자가기좋은카페",
+ "captions_multi": [
+  "혼자 있고 싶은 날, 송파 조용한 카페 📚\n책 읽고 작업하기 좋은 공간만 모았어요 🔖\n\n💬 댓글에 '조용' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#송파카페 #잠실북카페 #송리단길카페 #카공카페 #혼자가기좋은카페",
+  "📍 사색서랍 @thinking.cabinet\n•서울특별시 송파구 송파대로46길 12-1, 4층\n•매일 10:00-22:00 · 100% 예약제 무인 운영\n•좌석 3시간 15,000 (1인 소파·원형 책상·창가 책상)\n\n📍 Thinking Cabinet\n• Reservation-only unmanned book café",
+  "📍 나루터 @naruteoo\n•서울특별시 송파구 백제고분로41길 19-1, 2층\n•매일 12:00-24:00 · 정기휴무 없음\n•아메리카노 4,800 · 시그니처 나루블랙 · 저녁엔 술도\n\n📍 Naruteo\n• Coffee & drinks with long work tables",
+  "📍 서울책보고 @bookbogo_seoul\n•서울특별시 송파구 오금로 1\n•화-목 10:00-19:00 / 금·토 10:00-20:00 · 월요일 휴무\n•서울시 공공 헌책방 · 무료 입장 · 북토크·기획전\n\n📍 Seoul Book Bogo\n• Public second-hand bookstore with arch shelves",
+  "📍 땡스투홀리데이 @thankstoholiday_official\n•서울특별시 송파구 백제고분로46길 26-1, 1층\n•화-금 10:00-22:00 / 토-일 10:00-21:00 · 월요일 휴무\n•프렌치토스트 · 시그니처 크림 커피 · 반려동물 동반\n\n📍 Thanks To Holiday\n• Vintage café known for French toast",
+  "📍 마주이 @cafemajui\n•서울특별시 송파구 삼전로9길 4, 1층\n•핸드드립 커피 · 레몬 티라미수 · 시즌 타르트\n•반려견 동반 가능 · 영업시간은 인스타 공지 확인\n\n📍 Majui\n• Vintage café with hand-drip coffee near Samjeon Stn.",
+  "오늘은 어디서 쉬어갈까요?\n\n💬 댓글에 '조용' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 📚 편안한 시간 보내세요!"
+  ],
+  "message": "📚 송파 조용한 카페 | 지도 & 주차 정보\n\n01 사색서랍\n🗺 map.naver.com/p/entry/place/1388673023\n🅿️ 주차 공간 없음 → 유성주차장·송파여성문화회관\n\n02 나루터\n🗺 map.naver.com/p/entry/place/1747832649\n🅿️ 건물 내 주차 불가 → 석촌역 2번 출구 도보\n\n03 서울책보고\n🗺 map.naver.com/p/entry/place/1236619811\n🅿️ 서점 뒤편 유료 주차장 · 잠실나루역 1번 출구\n\n04 땡스투홀리데이\n🗺 map.naver.com/p/entry/place/1538965904\n🅿️ 매장 앞 무료 주차 (협소) · 송파동 공영주차장\n\n05 마주이\n🗺 map.naver.com/p/entry/place/1731558840\n🅿️ 주차 불가 → 삼전근린공원 공영주차장\n\n💡 사색서랍은 100% 예약제예요. 방문 전에 꼭 예약하세요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}

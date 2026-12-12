@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-bar",
+ "style": "mix",
+ "issue": "DEC · COCKTAIL BAR · 2026",
+ "handle": "@songpa.date",
+ "keyword": "바",
+ "keyword_aliases": [
+  "바",
+  "지도",
+  "주차",
+  "정보"
+ ],
+ "slides": [
+  {
+   "kind": "cover",
+   "img": "cover.jpg",
+   "badge": "연말 2차 저장 🥃",
+   "title": "송파 칵테일바,<br>오늘은 한 잔만 더",
+   "sub": "문 열면 다른 세상, 분위기 좋은 바",
+   "credit": "blog.naver.com/hgy0202"
+  },
+  {
+   "kind": "place",
+   "no": 1,
+   "name": "라이언하트",
+   "en": "LION HEART",
+   "insta": "bar_lionheart",
+   "near": "석촌호수로 284, 지하 104호",
+   "line": "석촌호수 옆 지하, 양식까지 수준급인 다이닝 바",
+   "sub": "화–토 18:00–00:30 · 일 –23:00 · 월 휴무",
+   "tags": [
+    "#다이닝바",
+    "#석촌호수"
+   ],
+   "bg": "p1_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/oomoon_ll"
+  },
+  {
+   "kind": "place",
+   "no": 2,
+   "name": "바 다빈치",
+   "en": "BAR DA VINCI",
+   "insta": "bar_davinci_jamsil",
+   "near": "올림픽로32길 11, 혜성빌딩 지하1층",
+   "line": "360도 회전문 너머, 르네상스 무드 바",
+   "sub": "평일 19:00–02:00 · 주말 18:00– · 시그니처 르네상스",
+   "tags": [
+    "#회전문",
+    "#방이동"
+   ],
+   "bg": "p2_bg.jpg",
+   "pics": [
+    [
+     "p2_f1.jpg",
+     "시그니처 칵테일"
+    ],
+    [
+     "p2_f2.jpg",
+     "앤티크 룸"
+    ]
+   ],
+   "credit": "blog.naver.com/hanm3421 · summer_new"
+  },
+  {
+   "kind": "place",
+   "no": 3,
+   "name": "바 더스크 잠실방이점",
+   "en": "BAR DUSK",
+   "insta": "maltbar_dusk",
+   "near": "오금로15길 7-20, 지하1층",
+   "line": "500종 넘는 위스키 벽, 샘플러로 취향 찾기",
+   "sub": "화–토 19:00–03:00 · 일·월 –01:00",
+   "tags": [
+    "#위스키바",
+    "#샘플러"
+   ],
+   "bg": "p3_bg.jpg",
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "위스키 샘플러"
+    ],
+    [
+     "p3_f2.jpg",
+     "위스키 & 초콜릿"
+    ]
+   ],
+   "credit": "blog.naver.com/nlogws · qhruddlwlsduddl · pinkrabbit88"
+  },
+  {
+   "kind": "place",
+   "no": 4,
+   "name": "페나",
+   "en": "PENNA",
+   "insta": "bar.penna",
+   "near": "오금로16길 9, 1층",
+   "line": "따뜻한 조명 아래 손으로 만드는 시그니처 칵테일",
+   "sub": "시그니처 칵테일 20,000 · 무료 주차",
+   "tags": [
+    "#시그니처칵테일",
+    "#송리단길"
+   ],
+   "bg": "p4_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/imdongri"
+  },
+  {
+   "kind": "place",
+   "no": 5,
+   "name": "버니홀",
+   "en": "BUNNY HOLE",
+   "insta": "bunnyhole.official",
+   "near": "송파대로48길 4, B01호",
+   "line": "토끼굴 따라 내려가는 비밀 아지트 바",
+   "sub": "평일 19:00–01:00 · 주말 18:00– · L.O 00:30",
+   "tags": [
+    "#비밀아지트",
+    "#석촌역"
+   ],
+   "bg": "p5_bg.jpg",
+   "pics": [],
+   "credit": "blog.naver.com/drumming_star"
+  },
+  {
+   "kind": "outro",
+   "img": "outro.jpg",
+   "title": "오늘 밤 2차,<br>어디로 갈까요?",
+   "list": [
+    [
+     "라이언하트",
+     "석촌호수로 284"
+    ],
+    [
+     "바 다빈치",
+     "올림픽로32길 11"
+    ],
+    [
+     "바 더스크",
+     "오금로15길 7-20"
+    ],
+    [
+     "페나",
+     "오금로16길 9"
+    ],
+    [
+     "버니홀",
+     "송파대로48길 4"
+    ]
+   ],
+   "credit": "blog.naver.com/nojji-",
+   "cta": "댓글에 <b style='color:#E8C27A'>'바'</b> 남기면<br>지도 + 주차 정보를 DM으로 보내드려요 📩"
+  }
+ ],
+ "caption": "송파 칵테일바, 오늘은 한 잔만 더 🥃\n데이트 2차·연말 모임에 좋은 분위기 바만 모았어요 🔖\n\n💬 댓글에 '바' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n1. 라이언하트 - @bar_lionheart\n📍 석촌호수로 284, 지하 104호\n석촌호수 옆 다이닝 바\n\n2. 바 다빈치 - @bar_davinci_jamsil\n📍 올림픽로32길 11, 혜성빌딩 지하1층\n360도 회전문 너머 르네상스 무드 바\n\n3. 바 더스크 잠실방이점 - @maltbar_dusk\n📍 오금로15길 7-20, 지하1층\n위스키 500종 벽, 샘플러로 취향 찾기\n\n4. 페나 - @bar.penna\n📍 오금로16길 9, 1층\n따뜻한 조명 아래 시그니처 칵테일\n\n5. 버니홀 - @bunnyhole.official\n📍 송파대로48길 4, B01호\n토끼굴 따라 내려가는 비밀 아지트\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 하단 표기\n\n#잠실칵테일바 #송리단길바 #방이동술집 #잠실위스키바 #연말데이트",
+ "captions_multi": [
+  "송파 칵테일바, 오늘은 한 잔만 더 🥃\n데이트 2차·연말 모임에 좋은 분위기 바만 모았어요 🔖\n\n💬 댓글에 '바' 남기면 지도 + 주차 정보 DM으로 보내드려요\n\n#잠실칵테일바 #송리단길바 #방이동술집 #잠실위스키바 #연말데이트",
+  "📍 라이언하트 @bar_lionheart\n•서울특별시 송파구 석촌호수로 284, 지하 104호\n•화-토 18:00-00:30 / 일 18:00-23:00 · 월요일 휴무\n•주류 주문 필수 · 네이버 예약 가능\n\n📍 Lion Heart\n• Dining bar by Seokchon Lake",
+  "📍 바 다빈치 @bar_davinci_jamsil\n•서울특별시 송파구 올림픽로32길 11, 혜성빌딩 지하1층\n•평일 19:00-02:00 / 주말 18:00-02:00 (L.O 01:30)\n•시그니처 칵테일 '르네상스' · 회전하는 비밀문 입구\n\n📍 Bar Da Vinci\n• Renaissance-themed bar behind a revolving door",
+  "📍 바 더스크 잠실방이점 @maltbar_dusk\n•서울특별시 송파구 오금로15길 7-20, 지하1층\n•화-토 19:00-03:00 / 일·월 19:00-01:00\n•위스키 500종 이상 · 위스키 샘플러 · 시그니처 칵테일\n\n📍 Bar Dusk\n• Whisky bar with 500+ bottles in Bangi-dong",
+  "📍 페나 @bar.penna\n•서울특별시 송파구 오금로16길 9, 1층\n•시그니처 칵테일 20,000 (아메리카노!·타코·비행)\n•바텐더 추천 칵테일 · 무료 주차\n\n📍 Penna\n• Cozy cocktail bar on Songridan-gil",
+  "📍 버니홀 @bunnyhole.official\n•서울특별시 송파구 송파대로48길 4, B01호\n•평일 19:00-01:00 / 주말 18:00-01:00 (L.O 00:30) · 휴무일은 방문 전 확인\n•칵테일 · 위스키 · 네이버 예약 가능\n\n📍 Bunny Hole\n• Hidden rabbit-hole cocktail & whisky bar",
+  "오늘 밤 2차, 어디로 갈까요?\n\n💬 댓글에 '바' 남기면 지도 + 주차 정보 DM으로 보내드려요\n같이 갈 사람 태그해 주세요!\n\n※ 영업시간·메뉴는 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 업데이트 → @songpa.date"
+ ],
+ "dm": {
+  "public_replies": [
+   "DM으로 보내드렸어요 📩 확인해 주세요!",
+   "보내드렸어요! 요청함도 한번 확인해 주세요 📩",
+   "DM 확인해 주세요 🥃 즐거운 밤 보내세요!"
+  ],
+  "message": "🥃 송파 칵테일바 | 지도 & 주차 정보\n\n01 라이언하트\n🗺 map.naver.com/p/entry/place/1905685997\n🅿️ 현대레이크빌 지하 유료주차장 (10분당 1,000원)\n\n02 바 다빈치\n🗺 map.naver.com/p/entry/place/1458196213\n🅿️ 주차 불가 → 인근 유료주차장\n\n03 바 더스크 잠실방이점\n🗺 map.naver.com/p/entry/place/1872091014\n🅿️ 발렛 10,000원 (오금로107 모델하우스 부스)\n\n04 페나\n🗺 map.naver.com/p/entry/place/2087184359\n🅿️ 무료 주차 가능\n\n05 버니홀\n🗺 map.naver.com/p/entry/place/1501230880\n🅿️ 주차 불가 → 석촌역 도보\n\n💡 금·토 밤은 만석이 잦아요. 네이버 예약 가능한 곳은 미리 잡고, 대중교통 이용하세요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
+ }
+}
