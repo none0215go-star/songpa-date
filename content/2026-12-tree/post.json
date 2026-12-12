@@ -52,16 +52,7 @@
    "en": "SOFITEL AMBASSADOR SEOUL",
    "insta": "sofitelseoul",
    "bg": "sofitel_bg.jpg",
-   "pics": [
-    [
-     "sofitel_f1.jpg",
-     "로비 화이트 트리"
-    ],
-    [
-     "sofitel_f2.jpg",
-     "겨울 정원"
-    ]
-   ],
+   "pics": [],
    "near": "잠실로 209",
    "line": "골드 조명 아치 입구, 로비엔 순백의 화이트 트리",
    "sub": "한지 조명과 흰 꽃으로 꾸민 겨울 정원 · 석촌호수 서호 앞",
@@ -115,16 +106,7 @@
     "#베이커리"
    ],
    "bg": "millbit_bg.jpg",
-   "pics": [
-    [
-     "millbit_f1.jpg",
-     "창가 트리 & 빵"
-    ],
-    [
-     "millbit_f2.jpg",
-     "식빵"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/psua2512"
   },
   {
@@ -134,16 +116,7 @@
    "en": "SEONGNAECHEON",
    "insta": "",
    "bg": "seongnae_bg.jpg",
-   "pics": [
-    [
-     "seongnae_f1.jpg",
-     "산타 포토존"
-    ],
-    [
-     "seongnae_f2.jpg",
-     "별빛 조명길"
-    ]
-   ],
+   "pics": [],
    "near": "송파구 오금동 75-4",
    "line": "12월 1일 점등, 산책로 따라 이어지는 트리와 별빛 조명",
    "sub": "무료 · 개롱역 1번 출구 5분 · 사진은 지난 시즌",
@@ -201,5 +174,6 @@
    "DM 확인해 주세요 🎄 즐거운 연말 되세요!"
   ],
   "message": "🎄 잠실 트리 명소 | 지도 & 주차·예약 정보\n\n01 롯데타운 크리스마스 마켓\n🗺 map.naver.com/p/entry/place/2086079093\n🅿️ 롯데월드몰 주차장 (유료) · 잠실역 이용 추천\n\n02 소피텔 앰배서더 서울\n🗺 map.naver.com/p/entry/place/1374313303\n🅿️ 호텔 주차장 (유료) · 잠실역 10번 출구 도보 7분\n\n03 까사부사노 송파점\n🗺 map.naver.com/p/entry/place/2085327189\n🅿️ 주차 불가 → 송파여성문화회관 · 석촌호수 공영주차장\n\n04 밀빛\n🗺 map.naver.com/p/entry/place/1907537128\n🅿️ 주차 불가 → 송파나루역에서 도보\n\n05 성내천 물빛광장\n🗺 map.naver.com/p/entry/place/507852660\n🅿️ 개롱역 1번 출구 도보 5분 · 오금역 2번 출구 도보 10분\n\n🎟 크리스마스 마켓 3차 예약: 12/7(월) 오후 2시 (네이버 예약 · 무료)\n✨ 롯데월드몰 외벽 크리스마스 타임 쇼: 매일 18~21시 정각\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

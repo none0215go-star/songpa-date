@@ -84,16 +84,7 @@
     "#회식"
    ],
    "bg": "grand_bg.jpg",
-   "pics": [
-    [
-     "grand_f1.jpg",
-     "탕수육"
-    ],
-    [
-     "grand_f2.jpg",
-     "해산물 요리"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/jaq520 · freeguy97"
   },
   {
@@ -110,16 +101,7 @@
     "#친구모임"
    ],
    "bg": "brother_bg.jpg",
-   "pics": [
-    [
-     "brother_f1.jpg",
-     "버크셔K 탕수육"
-    ],
-    [
-     "brother_f2.jpg",
-     "바 & 고량주 셀렉션"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/qawsed9029 · soulfree90 · lovepeacecozy",
    "pics_top": 600,
    "pics_size": 250
@@ -138,16 +120,7 @@
     "#크리스마스"
    ],
    "bg": "conme_bg.jpg",
-   "pics": [
-    [
-     "conme_f1.jpg",
-     "라구 뇨끼"
-    ],
-    [
-     "conme_f2.jpg",
-     "트러플 파스타"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/ssssss_1111"
   },
   {
@@ -197,5 +170,6 @@
    "DM 확인해 주세요 🥂 즐거운 연말 모임 되세요!"
   ],
   "message": "🥂 송파 연말 모임 장소 | 지도 & 주차 정보\n\n01 광화문등심 석촌호수점\n🗺 map.naver.com/p/entry/place/1915543888\n🅿️ 발렛 주차 (건물 50m 앞 주차타워)\n\n02 해남천일관 에비뉴엘 잠실점\n🗺 map.naver.com/p/entry/place/1429957556\n🅿️ 롯데월드몰 주차장 A~I구역 (주차 지원 없음)\n\n03 그랑차오\n🗺 map.naver.com/p/entry/place/1009565996\n🅿️ 건물 주차 문의\n\n04 형제애\n🗺 map.naver.com/p/entry/place/1573694859\n🅿️ 가게 앞 무료 2자리 (만차 시 주변 유료주차장)\n\n05 콘메\n🗺 map.naver.com/p/entry/place/1768499760\n🅿️ 주차 정보 없음 · 석촌역 도보\n\n💡 12월 금·토 저녁 룸은 2~3주 전에 마감되는 경우가 많아요\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

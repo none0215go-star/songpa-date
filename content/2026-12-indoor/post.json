@@ -16,7 +16,7 @@
    "badge": "추운 날 데이트 💍",
    "title": "추운 날엔<br>잠실 실내 데이트",
    "sub": "커플링·향수 만들기부터 물멍 카페까지",
-   "credit": "blog.naver.com/newzip48"
+   "credit": "blog.naver.com/pcsong812"
   },
   {
    "kind": "place",
@@ -60,16 +60,7 @@
     "#송리단길"
    ],
    "bg": "p2_bg.jpg",
-   "pics": [
-    [
-     "p2_f1.jpg",
-     "향료 바"
-    ],
-    [
-     "p2_f2.jpg",
-     "완성 향수"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/rimii1 · with_moment_",
    "pics_top": 110,
    "pics_size": 250
@@ -116,16 +107,7 @@
     "#커플템"
    ],
    "bg": "p4_bg.jpg",
-   "pics": [
-    [
-     "p4_f1.jpg",
-     "비즈 셀렉션"
-    ],
-    [
-     "p4_f2.jpg",
-     "팔찌 만들기"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/pcsong812 · everyhappyday66",
    "pics_top": 560,
    "pics_size": 250
@@ -144,16 +126,7 @@
     "#롯데월드몰"
    ],
    "bg": "p5_bg.jpg",
-   "pics": [
-    [
-     "p5_f1.jpg",
-     "수조 정원"
-    ],
-    [
-     "p5_f2.jpg",
-     "물멍 좌석"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/cold_gunn · luluyeony",
    "pics_top": 110,
    "pics_size": 250
@@ -205,5 +178,6 @@
    "DM 확인해 주세요 💍 행복한 데이트 되세요!"
   ],
   "message": "💍 잠실 실내 데이트 | 지도 & 주차 정보\n\n01 반지공방 드뷔엔\n🗺 map.naver.com/p/entry/place/2019407977\n🅿️ 주차 별도 확인 → 송파여성문화회관 주차장\n\n02 라오크 향수공방\n🗺 map.naver.com/p/entry/place/1227525829\n🅿️ 주차 불가 → 송파여성문화회관 주차장 (1시간 1,800원)\n\n03 드링킹드로잉 미술공방\n🗺 map.naver.com/p/entry/place/1087061597\n🅿️ 주차 가능\n\n04 플라비\n🗺 map.naver.com/p/entry/place/1701777760\n🅿️ 주차 정보 없음 · 송파나루역 도보\n\n05 아쿠아가든카페 롯데월드몰점\n🗺 map.naver.com/p/entry/place/1289070154\n🅿️ 롯데월드몰 주차장 (구매 시 할인)\n\n💡 공방은 대부분 네이버 예약제예요. 주말 오후는 미리 예약하고 가세요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

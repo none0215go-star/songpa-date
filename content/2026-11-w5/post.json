@@ -14,7 +14,7 @@
    "kind": "cover",
    "img": "cover.jpg",
    "badge": "저장 필수 📌",
-   "title": "송리단길·석촌<br>새로 생긴 카페 5",
+   "title": "송리단길·석촌<br>새로 생긴 카페",
    "sub": "이번 주말, 줄 서기 전에 먼저 가보기",
    "credit": "blog.naver.com/youououn"
   },
@@ -88,16 +88,7 @@
    "bg": "mere_bg.jpg",
    "near": "백제고분로41길 35, 2층",
    "sub": "크림라떼 · 갓 구운 소금빵 · 창가 벤치석",
-   "pics": [
-    [
-     "mere_f1.jpg",
-     "소금빵"
-    ],
-    [
-     "mere_f2.jpg",
-     "커피 & 크루아상"
-    ]
-   ],
+   "pics": [],
    "bg_pos": "center top",
    "pics_top": 560,
    "pics_size": 270,
@@ -177,16 +168,7 @@
    "bg": "archivist_bg.jpg",
    "near": "오금로16길 4",
    "sub": "아몬드 크루아상 · 에그타르트 · 해 질 녘 롯데타워 뷰",
-   "pics": [
-    [
-     "archivist_f1.jpg",
-     "페이스트리"
-    ],
-    [
-     "archivist_f2.jpg",
-     "크루아상 & 라떼"
-    ]
-   ],
+   "pics": [],
    "insta": "archivistcoffee"
   },
   {
@@ -218,16 +200,7 @@
    "bg": "wemua_bg.jpg",
    "near": "가락로 136, 1층",
    "sub": "들깨 바게트 3,500 · 시나몬 바브카 4,300 · 일·월 휴무",
-   "pics": [
-    [
-     "wemua_f1.jpg",
-     "바게트"
-    ],
-    [
-     "wemua_f2.jpg",
-     "바브카 · 식사빵"
-    ]
-   ],
+   "pics": [],
    "pics_top": 440,
    "insta": "huitmois_"
   },
@@ -277,5 +250,6 @@
   "📍 아키비스트 송파 @archivistcoffee\n•서울특별시 송파구 오금로16길 4\n•매일 09:00-22:00 (L.O 21:30) · 무료 주차 3~4대\n\n📍 Archivist Songpa\n• 4, Ogeum-ro 16-gil, Songpa-gu, Seoul\n• Daily: 9:00 AM-10:00 PM",
   "📍 위무아 @huitmois_\n•서울특별시 송파구 가락로 136, 1층\n•화-토 10:00-19:00 · 일·월 휴무 (방문 전 확인)\n\n📍 huit mois\n• 1F, 136, Garak-ro, Songpa-gu, Seoul\n• Tue-Sat: 10:00 AM-7:00 PM",
   "이번 주 송파 신상, 어디부터 가볼까요? ☕\n\n💬 댓글에 '지도' 남기면 5곳 지도 + 주차 정보 DM으로 보내드려요\n다녀온 곳은 댓글로 후기 알려주세요!\n\n※ 영업시간은 바뀔 수 있어요 · photo 각 장 표기\n매주 송파 신상 업데이트 → @songpa.date"
- ]
+ ],
+ "style": "mix"
 }

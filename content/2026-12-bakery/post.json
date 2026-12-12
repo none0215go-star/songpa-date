@@ -88,16 +88,7 @@
     "#잠실새내"
    ],
    "bg": "p3_bg.jpg",
-   "pics": [
-    [
-     "p3_f1.jpg",
-     "식사빵"
-    ],
-    [
-     "p3_f2.jpg",
-     "초코 캄파뉴"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/joorecord_",
    "pics_top": 560,
    "pics_size": 250
@@ -116,16 +107,7 @@
     "#석촌호수"
    ],
    "bg": "p4_bg.jpg",
-   "pics": [
-    [
-     "p4_f1.jpg",
-     "샌드위치 플레이트"
-    ],
-    [
-     "p4_f2.jpg",
-     "디저트"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/cure15 · haseulharu",
    "pics_top": 110,
    "pics_size": 250
@@ -144,16 +126,7 @@
     "#송리단길"
    ],
    "bg": "p5_bg.jpg",
-   "pics": [
-    [
-     "p5_f1.jpg",
-     "명란 바게트"
-    ],
-    [
-     "p5_f2.jpg",
-     "카이막"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/gkr4519",
    "pics_top": 110,
    "pics_size": 250
@@ -205,5 +178,6 @@
    "DM 확인해 주세요 🥐 맛있는 빵지순례 되세요!"
   ],
   "message": "🥐 송파 빵지순례 | 지도 & 영업일 정보\n\n01 오쿠쿠베이커리 잠실본점\n🗺 map.naver.com/p/entry/place/1800831323\n🅿️ 주차 정보 없음 · 송파나루역 도보\n\n02 쥬뗑뷔뜨\n🗺 map.naver.com/p/entry/place/1066945852\n🅿️ 주차 어려움 · 석촌역 도보\n\n03 효모\n🗺 map.naver.com/p/entry/place/1962246791\n🅿️ 인근 공영주차장 이용\n\n04 우스블랑 잠실\n🗺 map.naver.com/p/entry/place/2085024247\n🅿️ 주차 정보 없음 · 석촌고분역 도보\n\n05 르빵 송파점\n🗺 map.naver.com/p/entry/place/30889786\n🅿️ 주차 정보 없음 · 석촌역 도보\n\n💡 효모는 월·수·금만 열고 빵이 다 팔리면 일찍 닫아요. 오전에 가는 걸 추천해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

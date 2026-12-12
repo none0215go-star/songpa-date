@@ -16,7 +16,7 @@
    "badge": "연말 2차 저장 🍷",
    "title": "송파 와인바,<br>연말엔 한 잔 더",
    "sub": "레코드바부터 145m 야경 와인까지",
-   "credit": "blog.naver.com/sb3619"
+   "credit": "blog.naver.com/flowers_ssbb"
   },
   {
    "kind": "place",
@@ -32,16 +32,7 @@
     "#데이트"
    ],
    "bg": "p1_bg.jpg",
-   "pics": [
-    [
-     "p1_f1.jpg",
-     "리스 걸린 입구"
-    ],
-    [
-     "p1_f2.jpg",
-     "바 테이블"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/sb3619 · flowers_ssbb · edda2176",
    "pics_top": 560,
    "pics_size": 250
@@ -116,16 +107,7 @@
     "#석촌역"
    ],
    "bg": "p4_bg.jpg",
-   "pics": [
-    [
-     "p4_f1.jpg",
-     "밤의 외관"
-    ],
-    [
-     "p4_f2.jpg",
-     "창가 자리"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/power910510 · sunny__view",
    "pics_top": 110,
    "pics_size": 250
@@ -144,16 +126,7 @@
     "#와인뷔페"
    ],
    "bg": "p5_bg.jpg",
-   "pics": [
-    [
-     "p5_f1.jpg",
-     "와인 셀렉션"
-    ],
-    [
-     "p5_f2.jpg",
-     "안주 뷔페"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/xxgd75x · tngml180527",
    "pics_top": 110,
    "pics_size": 250
@@ -205,5 +178,6 @@
    "DM 확인해 주세요 🍷 즐거운 연말 보내세요!"
   ],
   "message": "🍷 송파 와인바 | 지도 & 주차 정보\n\n01 오르베\n🗺 map.naver.com/p/entry/place/1839438130\n🅿️ 주차 불가 → 송파나루역 도보\n\n02 로만티쿠스\n🗺 map.naver.com/p/entry/place/1190949731\n🅿️ 주차 정보 없음 · 잠실역 도보\n\n03 코르크서울 레코드바\n🗺 map.naver.com/p/entry/place/1870191540\n🅿️ 송파유성주차장 (1시간 600원) · 석촌역 공영주차장\n\n04 그린퍼센트\n🗺 map.naver.com/p/entry/place/1049152076\n🅿️ 주차 어려움 (방문 전 전화 확인)\n\n05 미드나잇145 롯데월드타워점\n🗺 map.naver.com/p/entry/place/1477556088\n🅿️ 롯데월드타워 주차장 (유료) · 잠실역 직결\n\n💡 연말 금·토 저녁은 예약하고 가는 게 안전해요. 대중교통 이용 추천!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

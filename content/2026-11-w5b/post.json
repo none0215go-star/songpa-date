@@ -14,7 +14,7 @@
    "kind": "cover",
    "img": "cover.jpg",
    "badge": "저장 필수 📌",
-   "title": "요즘 송파에서<br>뜨는 카페 5",
+   "title": "요즘 송파에서<br>뜨는 카페",
    "sub": "송리단길부터 석촌고분까지, 이번 주말 가볼 곳",
    "credit": "blog.naver.com/mmuki"
   },
@@ -25,16 +25,7 @@
    "en": "SLOW MATTER",
    "insta": "slowmatter_official",
    "bg": "slowmatter_bg.jpg",
-   "pics": [
-    [
-     "slowmatter_f1.jpg",
-     "티라미수"
-    ],
-    [
-     "slowmatter_f2.jpg",
-     "에이드"
-    ]
-   ],
+   "pics": [],
    "near": "백제고분로45길 18, 6층",
    "line": "6층 파노라마 통창으로 롯데타워가 한눈에",
    "sub": "월–목 12:00–22:00 · 금–일 12:00–24:00",
@@ -106,16 +97,7 @@
    "en": "SELLIER COFFEE BAR",
    "insta": "sellier_coffeebar",
    "bg": "sellier_bg.jpg",
-   "pics": [
-    [
-     "sellier_f1.jpg",
-     "라떼"
-    ],
-    [
-     "sellier_f2.jpg",
-     "페이스트리"
-    ]
-   ],
+   "pics": [],
    "near": "삼학사로 69, 1층",
    "line": "높은 층고와 통창이 시원한 필터커피 바",
    "sub": "평일 08:00–21:00 · 주말 10:00–21:00 · 석촌고분역 앞",
@@ -140,16 +122,7 @@
    "kind": "place",
    "no": 5,
    "bg": "casa_bg.jpg",
-   "pics": [
-    [
-     "casa_f1.jpg",
-     "시그니처 커피"
-    ],
-    [
-     "casa_f2.jpg",
-     "에그타르트 · 베이커리"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/luvourself33 · zipsoon24 · sunny__147",
    "pics_top": 430
   },
@@ -199,5 +172,6 @@
    "DM 확인해 주세요 🗺️ 즐거운 송파 데이트 되세요!"
   ],
   "message": "📍 요즘 송파에서 뜨는 카페 5 | 지도 & 주차 정보\n\n01 슬로우매터\n🗺 map.naver.com/p/entry/place/2029258992\n🅿️ 전용 주차 X → 인근 유료 민간주차장\n\n02 크로피\n🗺 map.naver.com/p/entry/place/2058122046\n🅿️ 주차 불가 → 석촌호수 공영주차장\n\n03 크레이브 샌드위치 클럽\n🗺 map.naver.com/p/entry/place/2022825209\n🅿️ 주차 불가 → 잠실새내역 도보 10분\n\n04 셀리에 커피바\n🗺 map.naver.com/p/entry/place/2042096083\n🅿️ 주차 불가 → 인근 공영주차장 (석촌고분역 바로 앞)\n\n05 까사부사노 송파점\n🗺 map.naver.com/p/entry/place/2085327189\n🅿️ 전용 주차 정보 없음 → 석촌호수 공영주차장\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

@@ -14,7 +14,7 @@
    "kind": "cover",
    "img": "cover.jpg",
    "badge": "저장 필수 📌",
-   "title": "송파에서 찾은<br>킷사텐 · 다방 5",
+   "title": "송파에서 찾은<br>킷사텐 · 다방",
    "sub": "벨벳 소파, 푸딩, 코타츠 그리고 다방",
    "credit": "blog.naver.com/heywant"
   },
@@ -77,16 +77,7 @@
    "en": "喫茶 유우링",
    "insta": "cafe_you_uring",
    "bg": "yuuring_bg.jpg",
-   "pics": [
-    [
-     "yuuring_f1.jpg",
-     "푸딩 파르페"
-    ],
-    [
-     "yuuring_f2.jpg",
-     "커스터드 푸딩"
-    ]
-   ],
+   "pics": [],
    "near": "백제고분로43길 4, 지하1층",
    "line": "푸딩과 파르페, 소품 구경까지 하는 일본 킷사",
    "sub": "영업일·시간은 인스타 공지 확인",
@@ -103,16 +94,7 @@
    "en": "COFFEE CHON",
    "insta": "",
    "bg": "coffeechon_bg.jpg",
-   "pics": [
-    [
-     "coffeechon_f1.jpg",
-     "군고구마 아이스크림"
-    ],
-    [
-     "coffeechon_f2.jpg",
-     "음료"
-    ]
-   ],
+   "pics": [],
    "near": "백제고분로39길 36, 2층",
    "line": "빨간 소파에 산수화, 그 시절 다방 그대로",
    "sub": "매일 10:00–20:00 · 석촌역 7번 출구",
@@ -136,16 +118,7 @@
    "kind": "place",
    "no": 5,
    "bg": "jaehaeseok_bg.jpg",
-   "pics": [
-    [
-     "jaehaeseok_f1.jpg",
-     "푸딩 & 커피"
-    ],
-    [
-     "jaehaeseok_f2.jpg",
-     "푸딩"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/luvjh0302 · didtldhs51"
   },
   {
@@ -194,5 +167,6 @@
    "DM 확인해 주세요 🗺️ 즐거운 송파 데이트 되세요!"
   ],
   "message": "📍 송파 킷사텐·다방 5 | 지도 & 주차 정보\n\n01 코히루\n🗺 map.naver.com/p/entry/place/1571643582\n🅿️ 주차 불편 → 인근 공영주차장\n\n02 멜티도나\n🗺 map.naver.com/p/entry/place/1217477030\n🅿️ 주차 가능 (블로그 기준, 방문 전 확인)\n\n03 유우링\n🗺 map.naver.com/p/search/유우링%20송리단길\n🅿️ 주차 정보 없음 → 석촌호수 공영주차장\n\n04 커피촌\n🗺 map.naver.com/p/search/커피촌%20석촌\n🅿️ 주차 불가 → 석촌호수 공영주차장\n\n05 재해석 석촌점\n🗺 map.naver.com/p/entry/place/1491796992\n🅿️ 주차 불가 → 석촌호수 공영주차장\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }

@@ -88,16 +88,7 @@
     "#순대국밥"
    ],
    "bg": "p3_bg.jpg",
-   "pics": [
-    [
-     "p3_f1.jpg",
-     "순대국밥"
-    ],
-    [
-     "p3_f2.jpg",
-     "반찬"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/luv2017_ · hansion741",
    "pics_top": 560,
    "pics_size": 250
@@ -116,16 +107,7 @@
     "#송리단길"
    ],
    "bg": "p4_bg.jpg",
-   "pics": [
-    [
-     "p4_f1.jpg",
-     "양지 쌀국수"
-    ],
-    [
-     "p4_f2.jpg",
-     "쌀국수 한 젓가락"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/assalabiyaa · hibi05",
    "pics_top": 560,
    "pics_size": 250
@@ -144,16 +126,7 @@
     "#석촌역"
    ],
    "bg": "p5_bg.jpg",
-   "pics": [
-    [
-     "p5_f1.jpg",
-     "바지락 칼국수"
-    ],
-    [
-     "p5_f2.jpg",
-     "왕만두"
-    ]
-   ],
+   "pics": [],
    "credit": "blog.naver.com/luck_hyxxn",
    "pics_top": 560,
    "pics_size": 250
@@ -205,5 +178,6 @@
    "DM 확인해 주세요 🥣 따뜻한 하루 보내세요!"
   ],
   "message": "🥣 송파 뜨끈한 국물 맛집 | 지도 & 주차 정보\n\n01 보승회관 방이점\n🗺 map.naver.com/p/entry/place/1148955093\n🅿️ 매장 앞 주차 가능 (방문 전 확인)\n\n02 안목 잠실\n🗺 map.naver.com/p/entry/place/2145826585\n🅿️ 매장 앞 3~5대 · 만차 시 효창플라자 주차장(유료)\n\n03 청와옥 본점\n🗺 map.naver.com/p/entry/place/1111611853\n🅿️ 건물 뒤 발렛 2,000원 (2시간) · 맞은편 공영주차장\n\n04 더빛남\n🗺 map.naver.com/p/entry/place/1145587166\n🅿️ 근처 공영주차장 이용\n\n05 황도바지락칼국수\n🗺 map.naver.com/p/entry/place/18483980\n🅿️ 매장 앞 발렛 (식사 시간 무료)\n\n💡 점심 12시~1시는 웨이팅이 있어요. 안목·청와옥은 캐치테이블 원격 줄서기가 편해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- }
+ },
+ "style": "mix"
 }
