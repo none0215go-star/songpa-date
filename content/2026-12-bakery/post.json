@@ -1,5 +1,6 @@
 {
  "id": "2026-12-bakery",
+ "style": "mix",
  "issue": "DEC · BAKERY · 2026",
  "handle": "@songpa.date",
  "keyword": "빵",
@@ -16,7 +17,7 @@
    "badge": "빵지순례 저장 🥐",
    "title": "송파 빵지순례,<br>여기부터 도장깨기",
    "sub": "루프탑 소금빵부터 월수금만 여는 빵집까지",
-   "credit": "blog.naver.com/mtr_1105"
+   "credit": "blog.naver.com/eeeeeeeua"
   },
   {
    "kind": "place",
@@ -35,16 +36,15 @@
    "pics": [
     [
      "p1_f1.jpg",
-     "소금빵"
+     "크루아상"
     ],
     [
      "p1_f2.jpg",
-     "초코 페이스트리"
+     "피스타치오 초코 크루아상"
     ]
    ],
-   "credit": "blog.naver.com/rnjsalsdudd · best7441",
-   "pics_top": 560,
-   "pics_size": 250
+   "credit": "blog.naver.com/tpwls753",
+   "pics_top": 600
   },
   {
    "kind": "place",
@@ -67,12 +67,11 @@
     ],
     [
      "p2_f2.jpg",
-     "깜빠뉴 & 스콘"
+     "잠봉뵈르 샌드위치"
     ]
    ],
-   "credit": "blog.naver.com/cobuck · fenorchid815",
-   "pics_top": 110,
-   "pics_size": 250
+   "credit": "blog.naver.com/nyang_lab · formyb1ue · nxxdx",
+   "pics_top": 560
   },
   {
    "kind": "place",
@@ -89,9 +88,7 @@
    ],
    "bg": "p3_bg.jpg",
    "pics": [],
-   "credit": "blog.naver.com/joorecord_",
-   "pics_top": 560,
-   "pics_size": 250
+   "credit": "blog.naver.com/formyb1ue"
   },
   {
    "kind": "place",
@@ -108,9 +105,7 @@
    ],
    "bg": "p4_bg.jpg",
    "pics": [],
-   "credit": "blog.naver.com/cure15 · haseulharu",
-   "pics_top": 110,
-   "pics_size": 250
+   "credit": "blog.naver.com/eogustpgus2"
   },
   {
    "kind": "place",
@@ -127,9 +122,7 @@
    ],
    "bg": "p5_bg.jpg",
    "pics": [],
-   "credit": "blog.naver.com/gkr4519",
-   "pics_top": 110,
-   "pics_size": 250
+   "credit": "blog.naver.com/yoonheewon10"
   },
   {
    "kind": "outro",
@@ -157,7 +150,7 @@
      "백제고분로41길 12"
     ]
    ],
-   "credit": "blog.naver.com/cure15",
+   "credit": "blog.naver.com/7061227",
    "cta": "댓글에 <b style='color:#E8C27A'>'빵'</b> 남기면<br>지도 + 영업일 정보를 DM으로 보내드려요 📩"
   }
  ],
@@ -178,6 +171,5 @@
    "DM 확인해 주세요 🥐 맛있는 빵지순례 되세요!"
   ],
   "message": "🥐 송파 빵지순례 | 지도 & 영업일 정보\n\n01 오쿠쿠베이커리 잠실본점\n🗺 map.naver.com/p/entry/place/1800831323\n🅿️ 주차 정보 없음 · 송파나루역 도보\n\n02 쥬뗑뷔뜨\n🗺 map.naver.com/p/entry/place/1066945852\n🅿️ 주차 어려움 · 석촌역 도보\n\n03 효모\n🗺 map.naver.com/p/entry/place/1962246791\n🅿️ 인근 공영주차장 이용\n\n04 우스블랑 잠실\n🗺 map.naver.com/p/entry/place/2085024247\n🅿️ 주차 정보 없음 · 석촌고분역 도보\n\n05 르빵 송파점\n🗺 map.naver.com/p/entry/place/30889786\n🅿️ 주차 정보 없음 · 석촌역 도보\n\n💡 효모는 월·수·금만 열고 빵이 다 팔리면 일찍 닫아요. 오전에 가는 걸 추천해요!\n\n매주 송파 업데이트 → 팔로우해두면 놓치지 않아요 🫶 @songpa.date"
- },
- "style": "mix"
+ }
 }
