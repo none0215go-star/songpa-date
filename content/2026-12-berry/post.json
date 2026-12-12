@@ -33,8 +33,17 @@
     "#송리단길"
    ],
    "bg": "p1_bg.jpg",
-   "pics": [],
-   "credit": "blog.naver.com/messinoona"
+   "pics": [
+    [
+     "p1_f1.jpg",
+     "딸기 생크림 케이크"
+    ],
+    [
+     "p1_f2.jpg",
+     "딸기 레이어 케이크"
+    ]
+   ],
+   "credit": "blog.naver.com/messinoona · ssp04038"
   },
   {
    "kind": "place",
@@ -76,8 +85,18 @@
     "#생과일"
    ],
    "bg": "p3_bg.jpg",
-   "pics": [],
-   "credit": "blog.naver.com/unoxjoy"
+   "pics": [
+    [
+     "p3_f1.jpg",
+     "딸기 쇼트케이크"
+    ],
+    [
+     "p3_f2.jpg",
+     "딸기 생크림 조각"
+    ]
+   ],
+   "credit": "blog.naver.com/unoxjoy · ybokvirus · toltol1998",
+   "pics_top": 560
   },
   {
    "kind": "place",
@@ -97,9 +116,13 @@
     [
      "p4_f1.jpg",
      "딸기 순우유 케이크"
+    ],
+    [
+     "p4_f2.jpg",
+     "과일 크레이프"
     ]
    ],
-   "credit": "blog.naver.com/dekiru90 · yumyum-zip"
+   "credit": "blog.naver.com/dekiru90 · yumyum-zip · gparkkii"
   },
   {
    "kind": "place",
@@ -115,8 +138,18 @@
     "#석촌역"
    ],
    "bg": "p5_bg.jpg",
-   "pics": [],
-   "credit": "blog.naver.com/30284denis"
+   "pics": [
+    [
+     "p5_f1.jpg",
+     "과일 토스트"
+    ],
+    [
+     "p5_f2.jpg",
+     "시즌 과일 토스트"
+    ]
+   ],
+   "credit": "blog.naver.com/30284denis · ahn-1113 · nyamine",
+   "pics_top": 560
   },
   {
    "kind": "outro",
